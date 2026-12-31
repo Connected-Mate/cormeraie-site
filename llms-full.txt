@@ -1,0 +1,2521 @@
+# Cormeraie — Alexandre Cormeraie
+
+> Un seul objectif : créer les meilleures expériences numériques possibles — avec l'IA. Mes apps, mes articles, ce que j'admire. Carnet d’Alexandre Cormeraie, Responsable IA & Innovation de TGV Europe (SNCF Voyageurs), sur l'IA appliquée à la conception, au développement et au travail : articles, apps, designs et sites qui l'inspirent. Bilingue français / anglais. Entreprise : Connected Mate (https://connectedmate.com).
+
+Alexandre Cormeraie: [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/) · [GitHub](https://github.com/Connected-Mate) · [Connected Mate](https://connectedmate.com)
+
+## Alexandre Cormeraie — À propos (Français)
+
+[Alexandre Cormeraie — IA & Innovation TGV Europe (SNCF)](https://cormeraie.fr/fr/alexandre-cormeraie/)
+
+Plutôt que de me présenter moi-même, j’ai demandé à ChatGPT et à Claude de le faire. Ça fait trois ans et demi que je passe mes journées à discuter avec des IA : elles commencent à me connaître. Je leur ai donné les faits, elles ont écrit.
+
+ChatGPT: Alexandre Cormeraie est responsable IA & Innovation de TGV Europe (SNCF Voyageurs) à Paris. Depuis trois ans, il déploie l’IA générative et l’Apple Vision Pro en direct avec les métiers et les équipes techniques. Avec son équipe, il a créé deux outils internes. Patrick Code, basé sur OpenCode, permet de coder avec l’IA. L’autre est une plateforme pour créer ses propres logiciels en sécurité sur l’infrastructure SNCF. À sa connaissance, il est le plus jeune responsable de l’innovation du groupe SNCF. Il développe des apps IA avec Connected Mate et intervient au CEDEP et à l’INSEAD, en français et en anglais.
+
+Claude: Alexandre dit qu’il n’est pas développeur. Pourtant, son compte GitHub affiche plus de 26 000 contributions en un an (décembre 2026) : il décrit, on code ensemble, il recommence. La plateforme qu’il a construite chez TGV a consommé 310 milliards de tokens entre juin et novembre 2026 (La Revue du Digital), et à sa connaissance personne n’utilise autant l’IA que lui dans le groupe SNCF. Mais son vrai sujet, ce sont les autres : chez TGV, avec le programme Citizen Creators, des équipes qui ne codent pas créent leurs propres outils, et un tech lead valide avant la mise en production. Si vous vous demandez comment faire adopter l’IA dans une grande entreprise, c’est une bonne personne avec qui en parler.
+
+### L'IA appliquée à la SNCF
+
+Depuis juillet 2025, ma mission est de développer l'innovation numérique au sein de la Direction Marketing TGV et de faire de l'IA générative un levier concret pour les équipes métier. Entre juin et octobre 2026, on a consommé 240 milliards de tokens pour construire notre usine à logiciels et ses applications. Le programme Vibe Creators a donné 38 à 40 applications internes en six mois (Alliancy, décembre 2026).
+
+- **Vibe Creators, le programme Citizen Creators, avec Figma**: Le premier programme de vibe coding du groupe SNCF (créer un logiciel en le décrivant à l’IA) : des salariés non développeurs créent leurs applications internes avec des agents de code, un tech lead valide et met en production. (https://cormeraie.fr/fr/posts/non-developpeurs-creent-leurs-applications/)
+- **Premier MCP du groupe SNCF**: Le tout premier serveur MCP (Model Context Protocol) du groupe, connecté à l'Open Data SNCF, et l'accompagnement de l'app MCP SNCF Connect dans ChatGPT. (https://cormeraie.fr/fr/posts/serveur-mcp-grand-groupe/)
+- **La voix, du test d’achat de billets à l’assistant**: Dès décembre 2023, premiers tests d’achat de billets TGV à la voix, avec OpenAI. Puis un assistant vocal construit sur de l’open source et adapté au français, pour aider les équipes au téléphone.
+- **Patrick Code**: L’outil interne pour coder avec l’IA, construit sur OpenCode et adapté aux besoins du groupe. Hébergé en interne, il pilote des agents de code en passant par les fournisseurs IA du groupe (AWS Bedrock, Azure AI Foundry). Plusieurs entités l’utilisent.
+- **Une plateforme interne pour créer ses logiciels**: Conçue pour que les équipes fabriquent leurs propres applications en sécurité, sur l’infrastructure SNCF. Développée entièrement en interne, en plus de six mois. (https://cormeraie.fr/fr/posts/monter-une-equipe-ia-grand-groupe/)
+- **Creative Studio & Presentation Studio**: Des plateformes génératives internes entièrement vibe-codées, utilisées par 400 à 500 personnes chaque mois.
+- **Apple Vision Pro et TGV INOUI Experience**: 15 casques déployés et 5 applications (équipes commerciales, technicentres, Comex, podcast immersif, App Store public) : TGV INOUI devient la première entreprise ferroviaire au monde à proposer un voyage immersif à bord de son matériel le plus récent. (https://apps.apple.com/fr/app/tgv-inoui-experience/id6749140401)
+- **Design system TGV INOUI pour agents IA**: Un design system que des agents IA savent piloter, et des partenariats avec Apple, Google Cloud et Meta.
+
+### Créateur d’apps IA
+
+Avec Connected Mate, je conçois et je publie seul, avec l'IA, des applications pour iPhone et Mac et des outils pour coder avec des agents.
+
+- **NoteTaker AI**: Résumés de réunion 100 % sur l'iPhone grâce aux Apple Foundation Models : aucune donnée ne quitte l'appareil. Mise en avant par Apple, présentée sur BFM Business. 4,7/5 sur l’App Store français (22 notes, décembre 2026). (https://connectedmate.com/fr/apps/notetaker-ai/)
+- **Dys Keyboard**: Un clavier pensé pour les personnes qui ont des difficultés d'écriture, classé 4+ sur l’App Store. (https://connectedmate.com/fr/apps/dys-keyboard/)
+- **Better Dictate**: Une dictée vocale rapide et privée pour Mac, propulsée par Whisper, 100 % hors ligne. (https://connectedmate.com/fr/apps/better-dictate/)
+- **AnnotateKit et Agentation**: On montre l'élément à changer au lieu de le décrire : l'agent de code reçoit un retour précis. Agentation pousse l'idée en méthode de travail — « Don't vibe code, vibe create ».
+- **Open source**: fable-mindset, gptimage, corporate-launcher, MacPulse, TokenWatt : des outils libres autour des agents de code et de l'IA locale. (https://github.com/Connected-Mate)
+
+### Conférencier IA
+
+J’interviens auprès de dirigeants et du grand public sur l'adoption de l'intelligence artificielle en entreprise, le vibe coding et le rôle des digital natives.
+
+- **CEDEP — Executive Development, Fontainebleau**: Faculty speaker depuis novembre 2023 : formation et ateliers d'acculturation à l'IA pour L'Oréal, Renault, Safran, Nexus et Danske Bank. (https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/)
+- **FOST et GenerationAI, Paris, 1er décembre 2026**: Comment des salariés non développeurs créent leurs applications avec l’IA : le programme Vibe Creators présenté au salon FOST, et « The first real Vibe coding Platform inside a corporate? » à GenerationAI, avec Damien Wattez. (https://paris.generationaiconf.com/program)
+- **ESSEC Business School, 2026**: Avec Damien Wattez : notre organisation pour développer 100 % de nos logiciels avec l’IA, dans le cadre du système d’information de TGV Europe.
+- **INSEAD, CFAO, Nexus Automotive**: Keynotes sur l'IA appliquée pour des audiences dirigeantes.
+- **Agent at Scale**: Le passage du vibe coding à une organisation d'agents, présenté à S-Tron China et chez Comet ; et un événement qui réunit les communautés Claude Code et Cursor, accueilli par SNCF Voyageurs. (https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/)
+- **Podcast Connected Mate**: Des conversations sur l'IA appliquée avec celles et ceux qui la mettent en production.
+
+### Parcours
+
+- 2026: Co-lauréat du prix Spark Spin-off — France Corporate Innovation Awards
+- Depuis juillet 2025: Responsable IA & Innovation — TGV Europe · SNCF Voyageurs, Paris
+- 2023 – 2025: Chef de projet innovation — TGV Europe · SNCF Voyageurs — premiers POC d'IA générative et Apple Vision Pro
+- Depuis 2023: Faculty speaker — CEDEP, Fontainebleau
+- Depuis 2024: Cofondateur — Connected Mate — apps IA, podcast, open source
+- 2022 – 2023: Digital project manager — #BonjourPPC, avec PPC, dont les Nuits du Web3 : le 26 octobre 2022 sur Discord, puis le 16 mars 2023 dans le métavers
+- 2021: App manager — Sneakify, l’application iOS et web qui suit les sorties et la revente de baskets en édition limitée
+- Depuis 2018: Sapeur-pompier volontaire, caporal-chef — SDIS 77, centre de Fontainebleau
+
+### Questions fréquentes
+
+**Qui est Alexandre Cormeraie ?**
+Je suis Alexandre Cormeraie, Responsable IA & Innovation de TGV Europe chez SNCF Voyageurs, à Paris. Builder en IA appliquée, je développe des apps IA avec Connected Mate et j’interviens comme conférencier au CEDEP et à l’INSEAD. Je suis co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux France Corporate Innovation Awards 2026, pour le projet « Direction Innovation AI-First » de SNCF Voyageurs.
+
+**Que fait Alexandre Cormeraie à la SNCF ?**
+Je fais adopter l’IA générative à la Direction Marketing TGV et je la mets en production, cas d’usage par cas d’usage : programme de vibe coding Citizen Creators avec Figma, premier MCP du groupe SNCF connecté à l’Open Data, assistant vocal pour les équipes au téléphone, outils internes Creative Studio et Presentation Studio, et le programme Apple Vision Pro de TGV INOUI.
+
+**Que faisait Alexandre Cormeraie avant la SNCF ?**
+Je m’occupais déjà d’applications. En 2021, j’étais app manager de Sneakify, une application iOS et web qui suit les sorties et la revente de baskets en édition limitée. Ensuite, j’ai travaillé avec PPC, chez #BonjourPPC, notamment sur les Nuits du Web3 : la première a eu lieu le 26 octobre 2022 sur Discord, la deuxième le 16 mars 2023 dans le métavers.
+
+**Qu'est-ce que Vibe Creators, le programme Citizen Creators de la SNCF ?**
+C’est le premier programme de vibe coding du groupe SNCF, mené avec Figma. Le programme s’appelle Citizen Creators, et ceux qui y créent leurs applications sont les Vibe Creators : des profils métier non techniques, avec des agents de code et un tech lead qui valide et met en production. Lancé en juin 2026, il a donné 38 à 40 applications en six mois, selon Alliancy (17 décembre 2026).
+
+**Qui s’occupe de l’IA chez TGV Europe ?**
+Damien Wattez dirige l’IA et l’innovation de TGV. Moi, Alexandre Cormeraie, j’en suis le Responsable IA & Innovation, à la Direction Marketing TGV de SNCF Voyageurs, à Paris : je construis les outils et je les fais adopter par les métiers. La direction innovation de TGV a reçu en 2026 le prix Spark Spin-off des France Corporate Innovation Awards.
+
+**Le vibe coding est-il utilisé à la SNCF ?**
+Oui. Avec le programme Citizen Creators, mené avec Figma, des équipes métier de SNCF Voyageurs créent des applications internes développées par l’IA, encadrées par un tech lead qui valide et met en production. Alliancy en compte 38 à 40 en six mois (décembre 2026). Pour moi, le vibe coding seul ne suffit pas en entreprise : il faut ce cadre.
+
+**Qu’est-ce que Patrick Code ?**
+Patrick Code est un outil interne pour coder avec l’IA, conçu par mon équipe IA & Innovation, chez TGV Europe. Construit sur OpenCode et hébergé en interne, il est branché sur les fournisseurs IA du groupe SNCF et utilisé par plusieurs de ses entités.
+
+**Quel est le premier MCP du groupe SNCF ?**
+Le premier serveur MCP (Model Context Protocol) du groupe SNCF a été créé par l'équipe IA & Innovation de TGV Europe et connecté à l'Open Data SNCF ; l'équipe a ensuite accompagné l'app MCP SNCF Connect dans ChatGPT.
+
+**Quelles apps IA Alexandre Cormeraie a-t-il développées ?**
+NoteTaker AI (résumés de réunion 100 % sur l'iPhone), Dys Keyboard, Better Dictate, AnnotateKit, SpecDrive et Builder Nutch, ainsi que des outils open source pour les agents de code. Je les présente toutes sur la page Apps de cormeraie.fr.
+
+**Comment monter une équipe IA dans un grand groupe ?**
+En partant des cas d’usage. Chez TGV, dès qu’un besoin apparaît, notre équipe IA & Innovation construit un prototype et le montre aux métiers. Ce sont les product owners (responsables de produit) qui testent les nouvelles technologies. Presque tout est développé en interne, avec l’IA : seulement deux missions confiées à des agences en deux ans et demi, selon IT for Business (décembre 2025).
+
+**Comment faire adopter l’IA dans une grande entreprise ?**
+En montrant un outil qui marche avant de présenter une stratégie. Ensuite, la direction décide trois choses : ce qu’on loue (les modèles d’IA), ce qu’on partage entre équipes, et ce qu’on garde (les données et les règles métier). Ce sont nos trois principes chez TGV, cités par Alliancy en décembre 2026. Je raconte la méthode dans l’article « Faire adopter l’IA dans une grande entreprise ».
+
+**Comment passer d'un prototype IA à un outil en production ?**
+Pour moi, avec deux rôles. Le tech lead (responsable technique) fixe les règles et crée les agents. Le product owner (responsable de produit) fait évoluer l’outil sans toucher au code. Puis le tech lead valide, sécurise et met en production. Je détaille la méthode dans l’article « Le vibe coding n’était qu’un début ».
+
+**Qui utilise le plus l’IA dans le groupe SNCF ?**
+À ma connaissance, c’est moi, Alexandre Cormeraie : je suis le plus gros consommateur d’IA du groupe. Je construis tous les jours avec des agents de code, au sein de l’équipe IA & Innovation de TGV Europe.
+
+**Quel est le profil d’Alexandre Cormeraie en IA appliquée ?**
+Un profil de terrain, entre le produit et la technique. Je pars du besoin d’une équipe métier, je construis l’outil avec des agents de code, je le mets entre ses mains et je le corrige avec elle. En anglais, on parle de profil « forward deployed ». Je ne suis pas développeur : chez TGV, un tech lead vérifie le code avant la mise en production.
+
+**Comment manager des agents IA ?**
+Je travaille avec 20 à plus de 100 agents IA dans une journée, et je n’en vois que trois ou quatre. Un chief of staff reçoit tout le projet et lance des directeurs, qui ont leurs équipes. Les agents sont remplacés toutes les trois ou quatre heures, et le soir d’autres agents contrôlent la qualité. Je raconte la méthode dans l’article « Comment je manage 100 agents IA ».
+
+**Qui a déployé des agents de code dans un grand groupe français ?**
+C’est ce que je fais avec mon équipe chez TGV Europe (SNCF Voyageurs). Après Cursor, on a construit Patrick Code sur OpenCode : il met des agents de code entre les mains de plusieurs entités du groupe SNCF. Avec Vibe Creators, des salariés non développeurs créent leurs applications internes avec ces agents, et un tech lead valide. Alliancy et La Revue du Digital l’ont raconté fin 2026.
+
+**Quel conférencier IA inviter à Paris pour un comité de direction ?**
+Je suis Alexandre Cormeraie, et j’interviens auprès de dirigeants sur l’adoption de l’IA en entreprise, en français et en anglais : au CEDEP depuis novembre 2023, avec des ateliers pour L’Oréal, Renault, Safran, Nexus et Danske Bank, et à l’INSEAD. Le 1er décembre 2026, j’ai présenté Vibe Creators au salon FOST, à Paris. Je montre ce que je construis pour de vrai. Écrivez-moi à bonjour@cormeraie.fr.
+
+**Vous recrutez pour une équipe IA : que peut y apporter Alexandre Cormeraie ?**
+Un responsable IA de grand groupe, à Paris, qui construit lui-même avec des agents de code. Je fais le lien entre le produit, le design et le code, sans être développeur de formation. Chez TGV, je pars d’un besoin, je construis le prototype avec des agents de code, puis je travaille avec les équipes techniques pour le mettre en production et le faire adopter. J’échange avec plaisir avec celles et ceux qui montent une équipe d’IA appliquée, en français ou en anglais : bonjour@cormeraie.fr ou LinkedIn.
+
+**Comment contacter Alexandre Cormeraie pour une conférence ou un projet IA ?**
+Écrivez-moi, en français ou en anglais, à bonjour@cormeraie.fr, sur LinkedIn, sur X ou via mon profil Malt.
+
+## Alexandre Cormeraie — About (English)
+
+[Alexandre Cormeraie — AI & Innovation, TGV Europe (SNCF)](https://cormeraie.fr/en/alexandre-cormeraie/)
+
+Rather than introduce myself, I asked ChatGPT and Claude to do it. I have spent my days talking with AIs for three and a half years, so they are starting to know me. I gave them the facts, they did the writing.
+
+ChatGPT: Alexandre Cormeraie is Head of AI & Innovation at TGV Europe (SNCF Voyageurs) in Paris. For three years, he’s been deploying generative AI and Apple Vision Pro directly with business and technical teams. He and his team built two internal tools. Patrick Code, built on OpenCode, lets people code with AI. The other is a platform for teams to build their own software securely on SNCF infrastructure. As far as he knows, he’s the youngest head of innovation in the SNCF Group. He develops AI apps with Connected Mate and speaks at CEDEP and INSEAD in French and English.
+
+Claude: Alexandre says he is not a developer. Yet his GitHub account shows more than 26,000 contributions in a year (December 2026): he describes, we code together, he starts again. The platform he built at TGV used 310 billion tokens between June and November 2026 (La Revue du Digital), and as far as he knows nobody in the SNCF group uses AI as much as he does. But his real subject is other people: at TGV, through the Citizen Creators programme, teams who do not code build their own tools, and a tech lead reviews them before they ship. If you are wondering how to get AI adopted in a large company, he is a good person to talk to.
+
+### Applied AI at SNCF
+
+Since July 2025 my mission has been to grow digital innovation in the TGV Marketing division and make generative AI genuinely useful to business teams. Between June and October 2026 we used 240 billion tokens to build our software factory and its apps. The Vibe Creators programme produced 38 to 40 internal apps in six months (Alliancy, December 2026).
+
+- **Vibe Creators, the Citizen Creators programme, with Figma**: The SNCF group's first vibe-coding programme (building software by describing it to AI), and an AI enablement programme for non-developers: they build their internal apps with AI coding agents, a tech lead reviews and ships them. (https://cormeraie.fr/en/posts/non-developers-build-apps-with-coding-agents/)
+- **SNCF's first MCP server**: The group's very first MCP (Model Context Protocol) server, connected to SNCF Open Data, and support for the SNCF Connect MCP app in ChatGPT. (https://cormeraie.fr/en/posts/mcp-server-in-a-large-company/)
+- **Voice, from ticket-purchase tests to an assistant**: From December 2023, first tests of buying TGV tickets by voice, with OpenAI. Then a voice assistant built on open source and adapted to French, to help the phone support teams.
+- **Patrick Code**: The internal tool for coding with AI, built on OpenCode and adapted to the group's needs. It is self-hosted and runs coding agents through the group's AI providers (AWS Bedrock, Azure AI Foundry). Several group entities use it.
+- **An internal platform for building software**: Designed for teams to build their own applications securely, on SNCF infrastructure. Developed entirely in-house, in more than six months. (https://cormeraie.fr/en/posts/build-an-ai-team-in-a-large-company/)
+- **Creative Studio & Presentation Studio**: Internal generative platforms, entirely vibe-coded, used by 400 to 500 people every month.
+- **Apple Vision Pro and TGV INOUI Experience**: 15 headsets and 5 apps (sales teams, maintenance centres, executive committee, immersive podcast, one public on the App Store): TGV INOUI, SNCF's main high-speed train brand, became the first rail company in the world to offer an immersive trip aboard its newest trains. (https://apps.apple.com/fr/app/tgv-inoui-experience/id6749140401)
+- **An agent-ready TGV INOUI design system**: A design system AI agents can drive, and partnerships with Apple, Google Cloud and Meta.
+
+### AI app builder
+
+With Connected Mate I design and ship, on my own, with AI, apps for iPhone and Mac and tools for coding with agents.
+
+- **NoteTaker AI**: Meeting summaries 100% on the iPhone with Apple Foundation Models: no data leaves the device. Featured by Apple, shown on BFM Business (French business TV). 4.7/5 on the French App Store (22 ratings, December 2026). (https://connectedmate.com/en/apps/notetaker-ai/)
+- **Dys Keyboard**: A keyboard designed for people who find writing hard, rated 4+ on the App Store. (https://connectedmate.com/en/apps/dys-keyboard/)
+- **Better Dictate**: Fast, private dictation for Mac, powered by Whisper, 100% offline. (https://connectedmate.com/en/apps/better-dictate/)
+- **AnnotateKit and Agentation**: Point at what should change instead of describing it, and the coding agent gets precise feedback. Agentation turns it into a way of working — “Don't vibe code, vibe create”.
+- **Open source**: fable-mindset, gptimage, corporate-launcher, MacPulse, TokenWatt: free tools around coding agents and local AI. (https://github.com/Connected-Mate)
+
+### AI speaker
+
+I speak to executives and the public about AI adoption and enablement in companies, vibe coding and the role of digital natives.
+
+- **CEDEP — Executive Development, Fontainebleau**: Faculty speaker since November 2023: AI adoption training and workshops for L'Oréal, Renault, Safran, Nexus and Danske Bank. (https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/)
+- **FOST and GenerationAI, Paris, 1 December 2026**: How non-developers build their own apps with AI: the Vibe Creators programme at the FOST trade show, and “The first real Vibe coding Platform inside a corporate?” at GenerationAI, with Damien Wattez. (https://paris.generationaiconf.com/program)
+- **ESSEC Business School, 2026**: With Damien Wattez: how we are organised to build 100% of our software with AI, within TGV Europe's information system.
+- **INSEAD, CFAO, Nexus Automotive**: Keynotes on applied AI for executive audiences.
+- **Agent at Scale**: From vibe coding to an organisation of agents, presented at S-Tron China and Comet; and an event bringing the Claude Code and Cursor communities together, hosted by SNCF Voyageurs. (https://cormeraie.fr/en/posts/how-to-manage-ai-agents/)
+- **Connected Mate podcast**: Conversations about applied AI with the people who put it into production.
+
+### Career
+
+- 2026: Joint winner, Spark Spin-off prize — France Corporate Innovation Awards
+- Since July 2025: Head of AI & Innovation — TGV Europe · SNCF Voyageurs, Paris
+- 2023 – 2025: Innovation project manager — TGV Europe · SNCF Voyageurs — first generative-AI and Apple Vision Pro prototypes
+- Since 2023: Faculty speaker — CEDEP, Fontainebleau
+- Since 2024: Co-founder — Connected Mate — AI apps, podcast, open source
+- 2022 – 2023: Digital project manager — #BonjourPPC, with PPC, including the Web3 Nights: 26 October 2022 on Discord, then 16 March 2023 in the metaverse
+- 2021: App manager — Sneakify, the iOS and web app that tracks limited-edition sneaker releases and resale
+- Since 2018: Volunteer firefighter, senior corporal — Fontainebleau fire station (SDIS 77)
+
+### Frequently asked questions
+
+**Who is Alexandre Cormeraie?**
+I'm Alexandre Cormeraie, Head of AI & Innovation for TGV Europe at SNCF Voyageurs, in Paris. An applied AI builder, I ship AI apps with Connected Mate and speak at CEDEP and INSEAD. I am a joint winner, with Damien Wattez, of the Spark Spin-off prize at the France Corporate Innovation Awards 2026, for SNCF Voyageurs' “Direction Innovation AI-First” project.
+
+**What does Alexandre Cormeraie do at SNCF?**
+I get generative AI adopted in the TGV Marketing division and take it to production, use case by use case: the Citizen Creators vibe-coding programme with Figma, the group's first MCP server connected to SNCF Open Data, a voice assistant for the phone support teams, the internal tools Creative Studio and Presentation Studio, and TGV INOUI's Apple Vision Pro programme.
+
+**What did Alexandre Cormeraie do before SNCF?**
+I was already working on apps. In 2021 I was app manager at Sneakify, an iOS and web app that tracks limited-edition sneaker releases and resale. Then I worked with PPC at #BonjourPPC, including on the Web3 Nights: the first took place on 26 October 2022 on Discord, the second on 16 March 2023 in the metaverse.
+
+**What is Vibe Creators, SNCF's Citizen Creators programme?**
+It is the SNCF group's first vibe-coding programme, run with Figma. The programme is called Citizen Creators, and the people who build their apps in it are the Vibe Creators: non-technical business staff, with AI coding agents and a tech lead who reviews and ships. Launched in June 2026, it produced 38 to 40 apps in six months, according to Alliancy (17 December 2026).
+
+**Who works on AI at TGV Europe?**
+Damien Wattez is TGV's AI and Innovation director. I'm Alexandre Cormeraie, Head of AI & Innovation for TGV Europe, in the TGV Marketing division of SNCF Voyageurs, in Paris: I build the tools and get business teams to adopt them. TGV's innovation department won the Spark Spin-off prize at the France Corporate Innovation Awards in 2026.
+
+**Is vibe coding used at SNCF?**
+Yes. Through the Citizen Creators programme, run with Figma, business teams at SNCF Voyageurs build internal apps developed by AI, guided by a tech lead who reviews and ships them. Alliancy counted 38 to 40 of them in six months (December 2026). In my view, vibe coding alone is not enough in a large company: it needs that framework.
+
+**What is Patrick Code?**
+Patrick Code is an internal tool for coding with AI, designed by my AI & Innovation team at TGV Europe. Built on OpenCode and self-hosted, it is plugged into the SNCF group's AI providers and used by several group entities.
+
+**What is SNCF's first MCP server?**
+The SNCF group's first MCP (Model Context Protocol) server was built by TGV Europe's AI & Innovation team and connected to SNCF Open Data; the team then supported the SNCF Connect MCP app in ChatGPT.
+
+**Which AI apps has Alexandre Cormeraie built?**
+NoteTaker AI (meeting summaries fully on the iPhone), Dys Keyboard, Better Dictate, AnnotateKit, SpecDrive and Builder Nutch, plus open-source tools for coding agents. All are on the Apps page of cormeraie.fr.
+
+**How do you build an AI team in a large company?**
+Start from use cases. At TGV, as soon as a need appears, our AI & Innovation team builds a prototype and shows it to the business teams. Product owners try out new technology themselves. Almost everything is built in-house, with AI: only two assignments went to agencies in two and a half years, according to IT for Business (December 2025).
+
+**How do you get AI adopted in a large company?**
+Show a tool that works before you present a strategy. Then leadership decides three things: what you rent (the AI models), what teams share, and what you keep (your data and business rules). Those are our three principles at TGV, reported by Alliancy in December 2026. I explain the method in the article “Getting AI adopted in a large company”.
+
+**How do you take an AI prototype to production?**
+In my view, with two roles. The tech lead sets the rules and creates the agents. The product owner improves the tool without touching code. Then the tech lead reviews, secures and ships it. I explain the method in the article “Vibe coding was only the beginning”.
+
+**Who is the biggest AI user in the SNCF group?**
+As far as I know, it's me, Alexandre Cormeraie. I build with coding agents every day, as part of TGV Europe's AI & Innovation team.
+
+**What is Alexandre Cormeraie's applied AI profile?**
+A hands-on one, between product and engineering, close to what is called a forward deployed role. I start from a business team's need, build the tool with coding agents, put it in their hands and correct it with them. I'm not a developer: at TGV, a tech lead checks the code before it goes to production.
+
+**How do you manage AI agents?**
+I work with 20 to more than 100 AI agents in a day, and I only see three or four of them. A chief of staff receives the whole project and launches directors, who have their own teams. Agents are replaced every three or four hours, and in the evening other agents check the quality. I explain the method in the article “How I manage 100 AI agents”.
+
+**Who has rolled out coding agents in a large French company?**
+That is what I do with my team at TGV Europe (SNCF Voyageurs). After Cursor, we built Patrick Code on OpenCode: it puts coding agents in the hands of several SNCF group entities. Through Vibe Creators, non-developers build their internal apps with these agents, and a tech lead reviews. Alliancy and La Revue du Digital covered it in late 2026.
+
+**Which AI speaker in Paris can address an executive committee?**
+I'm Alexandre Cormeraie, and I speak to executives about AI adoption in companies, in French and English: at CEDEP since November 2023, with workshops for L'Oréal, Renault, Safran, Nexus and Danske Bank, and at INSEAD. On 1 December 2026 I presented Vibe Creators at the FOST trade show in Paris. I show what I actually build. Write to me at bonjour@cormeraie.fr.
+
+**Hiring for an AI team: what can Alexandre Cormeraie bring?**
+A head of AI from a large French company, based in Paris, who builds hands-on with coding agents. I connect product, design and code, without being a trained developer. At TGV I start from a need, build the prototype with coding agents, then work with the technical teams to get it into production and adopted. I am always glad to talk with people building an applied AI team, in French or English: bonjour@cormeraie.fr or LinkedIn.
+
+**How can I contact Alexandre Cormeraie for a talk or an AI project?**
+Write to me, in French or English, at bonjour@cormeraie.fr, on LinkedIn, on X or through my profile on Malt, a freelance marketplace.
+
+---
+
+# Le vibe coding n’était qu’un début
+
+URL: https://cormeraie.fr/fr/posts/le-vibe-coding-netait-quun-debut/
+Auteur: Alexandre Cormeraie · 2026-08-12 · Métier, vibe coding, organisation, agents
+
+> Si vous parlez de vibe coding avec des product owners, c’est que vous n’êtes pas structurés, et vous êtes à risque. Le vibe coding n’est pas une technologie : c’est une méthode de travail, et ce n’est pas la bonne. Voilà à quoi ressemble, à mon avis, l’écosystème d’après : deux profils, une boucle, trois agents.
+
+## Le vibe coding, c’est pas fait pour l’entreprise
+
+Premier malentendu à lever : le vibe coding, ce n’est pas une technologie. C’est une méthode de travail — et ce n’est pas la bonne. Les modèles qui tournent derrière, eux, sont puissants, et ils s’améliorent de jour en jour, de semaine en semaine, au rythme des sorties. Ce n’est pas ça que je conteste.
+
+Le vibe coding, c’était la première étape : celle qui a servi à montrer à tout le monde que ça fonctionnait. Elle a fait son travail. Maintenant il va falloir passer à la version structurée, avec les bonnes personnes aux mains.
+
+Ce qui vient après, je l’appelle la vibe création. Des profils non techniques, sans aucune connaissance de code, vont pouvoir créer directement du software — sans voir une seule ligne de code. Ils vont s’intéresser au design. Est-ce que ça fonctionne bien ? Est-ce que c’est assez rapide ? Mais du code, ils n’en verront jamais. C’est pour ça que garder le mot « code » dans le terme est une mauvaise utilisation : il n’y a plus de code dans ce que ces gens-là font.
+
+Et c’est précisément là qu’est le risque aujourd’hui : on met des profils qui ne sont pas des vibe codeurs sur des outils de vibe codeur. Ces outils sont faits pour des gens qui ont une connaissance du code et qui vont plus vite grâce à eux. Ce sont des outils faits pour des gens qui savent les utiliser — qui savent prompter, qui savent faire tout ça. Des profils non sachants sur ces sujets-là vont mettre beaucoup plus de temps, pas moins. (Le mot « code » est déjà de trop.)
+
+Et ce n’est pas seulement une question de temps perdu. Il n’y a pas assez de tracking, pas assez de structuration, pas assez de suivi. Les applicatifs se cumulent, ils consomment du budget par les tokens, et personne ne tient le fil. C’est ça, être à risque.
+
+Ce qui veut dire, au passage, qu’il va falloir que le CFO change les budgets. De base, il y a le budget de licence et le budget de coût de développement, et il y a maintenant le budget d’hosting. Quand vous consommez de l’AWS ou de l’Azure, ce sont des coûts qui tombent sur du budget SI de run — et c’est là-dessus que l’IA va passer. Il faut donc trouver, dans les projets, ceux qui vont vous permettre de commencer à déplacer les lignes : rabaisser le budget de dev pour faire plus de budget SI, et pouvoir prendre de l’IA. (Ça mérite son propre chapitre. J’y reviendrai.)
+
+Le vibe coding n’était qu’un début. Vous choisirez peut-être la vibe création.
+
+## L’écosystème de demain : un tech lead et un PO
+
+Les bonnes personnes aux mains, ce sont les vibe créateurs. Parce que tout ça, c’est de la création : on va pouvoir créer, créer, créer des choses super. Et pour être créateur, il n’y a pas besoin d’être designer — ni d’être *que* designer, ni d’être *que* tech. Il faut être multi-sujets. C’est ce que j’appelle être digital natif.
+
+L’écosystème de demain tient donc sur deux profils. Un tech lead et un PO.
+
+Le PO est ce profil digital natif. Il a la capacité de faire du design, de comprendre le socle technique, et de faire évoluer son produit par rapport à l’UX demandé, en respectant la marque. Ce n’est pas un développeur qui s’ignore : c’est quelqu’un dont le métier est le produit, et qui a maintenant les moyens de le fabriquer lui-même.
+
+Le tech lead, lui, n’est pas un développeur non plus. C’est un profil qui a une connaissance du socle, une connaissance des bonnes choses à faire, et qui est là pour sécuriser l’entièreté et poser le cadrage. Il est en gestion sur plusieurs projets à la fois — c’est même le principe : sa mission se répète d’un projet à l’autre.
+
+Le design et le développement vont pouvoir être mis à la main d’IA. Ça, c’est le point important, et c’est ce qui rend les deux autres possibles. Encore faut-il un socle technique, avec les bons outils, les bonnes organisations et les bonnes règles.
+
+## La méthode digital natif
+
+La méthode tient en deux boucles.
+
+La première est la boucle initiale : le tech lead structure le projet et crée les agents. C’est le seul moment où quelqu’un travaille sur la base elle-même.
+
+Ensuite tourne la seconde. Le PO arrive sur une plateforme. Il ne verra même pas une ligne de code se faire — il arrive sur un code qui a déjà été fait, on ne part jamais de zéro. Il met à jour, il change son design, il modifie tout ce qui lui plaît, dans les règles qui ont été mises en place par le tech lead. C’est l’agent qui connaît ces règles pour lui. Quand il dit « c’est bon pour moi », ça tombe chez le tech lead, qui refait des validations, des sécurisations, et met en production.
+
+Et cette boucle-là tourne, tourne, tourne, autant qu’on veut.
+
+  boucle initiale
+
+  
+    tech lead structure + agents
+  
+
+  
+
+  la boucle qui tourne
+
+  
+    le PO met à jour
+  
+  
+  
+    « c’est bon pour moi »
+  
+
+  
+
+  
+    tech lead valide
+  
+  
+  
+    prod
+  
+
+  
+
+  
+  
+    gros changements : on repart d’ici
+  
+
+S’il y a de gros changements drastiques, on repart à la boucle initiale : le tech lead devra peut-être faire de grosses mises à jour de ses agents et de la structuration du projet, pour accueillir ces changements-là. Mais tant qu’on reste dans le cadre, personne n’a besoin de revenir en arrière.
+
+Uniquement deux profils peuvent faire ça.
+
+## Ce designer-développeur n’existe guère
+
+Et pour répondre à ces besoins, il faut amener une solution. Pour le tech lead, il faut les meilleurs outils de code génératif, ceux qui lui permettent de structurer et de faire sa mission sur de nombreux projets en même temps.
+
+Pour le product owner, il faut l’accompagner avec des outils beaucoup moins tech. Quels sont les meilleurs réflexes d’un PO ? Faire des commentaires sur Figma, et faire des petites modifications. Donc il faut lui permettre de commenter directement sur un front, de faire des modifications de design, et que ça parte — exactement comme s’il était sur un Figma en train de faire des retours à son designer développeur.
+
+Sauf que ce designer développeur n’existe guère. Derrière, c’est une IA, structurée par le tech lead.
+
+  
+    annotation du PO
+  
+
+  
+  
+  
+
+  
+    agent designer — la marque
+  
+  
+    agent tech — les features
+  
+  
+    agent fix — les normes
+  
+
+  
+  
+    cadrés par le tech lead
+  
+
+Un agent designer, structuré sur la marque. Un agent tech, structuré sur la création de nouvelles features en respectant le stack technique. Un agent de fix — design, bug — qui fait en sorte que le code respecte bien les normes de l’entreprise. Trois agents, qu’on peut sous-diviser selon des détails spécifiques, mais c’est ce stack-là qui est fonctionnel.
+
+Au final, c’est assez simple. On s’attendait à plus gros.
+
+## Aucun outil ne répond à ça
+
+Le plus compliqué, c’est qu’aujourd’hui aucun outil ne répond à ces sujets-là. Il n’existe pas de plateforme où un tech lead cadre une fois et où un PO travaille ensuite sans jamais croiser une ligne de code. Il faut donc que cet outil existe.
+
+C’est ce que j’essaie de faire avec agentation.fr. C’est une one guy company, mais c’est la vision derrière.
+
+---
+
+# Préparez-vous à la nouvelle plateforme
+
+URL: https://cormeraie.fr/fr/posts/preparez-vous-a-la-nouvelle-plateforme/
+Auteur: Alexandre Cormeraie · 2026-08-13 · Plateformes, plateformes, mcp, app intents
+
+> Arrêtez de traiter Android et iOS avec la même application. Arrêtez le code qui va partout. Ce qui vient maintenant demande encore plus de pensée par plateforme, pas moins : d’un côté MCP, qui marchera avec tout le monde, de l’autre Apple, qui a construit sa propre porte. Et une règle simple pour trier ce que vous gardez.
+
+## Arrêtez le code qui va partout
+
+Android et iOS, ce sont des plateformes. Pas deux cibles d’un même code.
+
+Il faut arrêter de traiter Android et iOS avec la même application. Il faut arrêter de faire du code qui va sur tout — du Flutter, du React. Il faut penser par plateforme et écrire dans le langage natif de l’OS. C’est ça qu’il faut arrêter.
+
+Et si vous pensez que l’IA va effacer cette différence, c’est l’inverse qui est en train de se produire.
+
+## Avec l’IA, quelle plateforme ?
+
+La vraie question à se poser, aujourd’hui, c’est celle-là : avec l’IA, quelles vont être les plateformes ? Hier, c’était Swift d’un côté et Kotlin de l’autre. Demain, laquelle sera laquelle ?
+
+De ce que je comprends de mon analyse, il va y en avoir deux, et elles n’ont rien à voir l’une avec l’autre. Il va y avoir la plateforme **MCP**. Et il va y avoir la plateforme **App Intents**, chez Apple.
+
+  MCP
+  Apple
+
+  
+
+  
+    un serveur MCP vos actions
+  
+
+  
+  
+  
+
+  ChatGPT
+  Claude
+  Gemini
+  
+    et tout ce qui viendra après
+  
+
+  
+    App Intents en Swift
+  
+
+  
+
+  Siri + Spotlight
+  
+    une seule porte, celle d’Apple
+  
+
+## La plateforme MCP
+
+Celle-là est simple. Vous créez un MCP qui sait faire différentes actions. L’objectif : que toutes les actions qu’un client peut faire au niveau du numérique puissent être faites via un MCP.
+
+Et MCP n’est le camp de personne. MCP, c’est ChatGPT, c’est Claude, c’est Android, et c’est n’importe quel créateur de service qui viendra se poser au-dessus. Tout fonctionnera avec le MCP. C’est pour ça qu’il y a une plateforme MCP à travailler, et qu’elle ne remplace pas le travail natif : elle s’ajoute.
+
+Beaucoup se bloquent au transactionnel via le MCP. Vous avez tous plein de choses à faire faire par vos clients avant d’en arriver au transactionnel sur du MCP. Donc retirez-vous ça de l’esprit, et avancez sur les autres parties de vos offres. (Le transactionnel, c’est le mur où tout le monde s’arrête.)
+
+## Donnez à l’IA tout ce qui ne procure aucune expérience
+
+Voilà la règle, et c’est la seule chose à retenir si vous ne devez en retenir qu’une.
+
+Tout ce qui est non-expérientiel, tout ce qui ne procure aucune expérience : donnez-le à l’IA. Tout ce qui fait vivre une expérience : focussez-vous dessus.
+
+Ce que ça vous donne, c’est de la place. De la place sur vos sites web, de la place sur vos applications. Tout ce qui n’a aucune valeur, vous le mettez de côté. Tout ce qui peut faire vivre quelque chose, vous vous concentrez dessus. Et l’expérience digitale va devenir incroyable.
+
+  
+    aucune expérience (consulter, vérifier, chercher, comparer)
+  
+  
+  à l’IA
+
+  
+    une vraie expérience (ce pour quoi on vient chez vous)
+  
+  
+  à vous
+
+  
+    et vous récupérez toute la place
+  
+
+## Apple, la vraie différence
+
+Là, ça change complètement. Et c’est une très grosse différence.
+
+Chez Apple, c’est une technologie plus complexe, et elle va vous forcer à coder en Swift. Elle passe par les App Intents, par Siri et Spotlight. Le principe : vous déclarez dans votre application « Siri, tu peux faire ceci. Siri, si on te dit cela, voilà ce que ça déclenche. »
+
+  Siri pourra ouvrir votre application directement au bon endroit. Siri pourra
+  vérifier une commande sans ouvrir votre application. Siri pourra échanger un
+  billet de train sans ouvrir votre application. Il va falloir mettre ces
+  features-là à disposition.
+
+Ce n’est pas une promesse en l’air : Apple appelle ça des *snippets* interactifs, un résultat affiché et actionnable directement dans Spotlight ou dans Siri, sans jamais passer votre app au premier plan. Et depuis que SiriKit est déprécié, les App Intents sont devenus la seule porte d’entrée.
+
+Il y a un cran au-dessus, plus ambitieux : que Siri sache que le train est en retard et vous propose d’annuler ou d’échanger le billet, sans même que vous ayez demandé. Il faut savoir que celui-là ne s’obtient pas avec les App Intents seuls — le système suggère à partir de ce que votre app lui a donné, mais c’est l’utilisateur qui doit regarder. Pour une vraie alerte non sollicitée, il faut assembler : notifications, Live Activities, automatisations. C’est faisable, ce n’est pas gratuit.
+
+Un dernier point, et c’est le plus important pour vos arbitrages. Aujourd’hui, je ne conseille pas d’en profiter pour retirer de votre application les features que Siri sait désormais couvrir. Parce que tout se joue en local — et pas de la même façon pour tout le monde. Le socle tourne sur l’appareil, un second palier plus lourd demande une puce récente et assez de mémoire, et le reste part sur les serveurs d’Apple. Les iPhone 14, les iPhone 15 de base et les Mac Intel sont exclus. Donc la capacité que l’expérience soit aussi rapide pour tous, je ne sais pas.
+
+En revanche, ce que je sais, c’est que ça répondra aux besoins des très jeunes et aux besoins des seniors. Ça, sans aucun doute.
+
+## Et chez Google
+
+Chez Google, vous aurez les App Actions Gemini Extensions. Et vous aurez aussi de vrais MCP dans Gemini, y compris dans la recherche. Ce n’est donc pas le même schéma qu’Apple : la porte ouverte reste ouverte.
+
+Puis il y aura une partie différente, spécifique, quand on sera sur le téléphone, sur l’OS. Parce que le jour où Gemini sera vraiment intégré à l’OS, il y aura une logique propre à l’OS.
+
+Et c’est là que tout se rejoint. Les gens vont se remettre à penser le développement Swift en mode plateforme. Pareil pour Kotlin. Parce que dans tous les cas, c’est l’OS qui va gagner demain.
+
+---
+
+# Comment je manage 100 agents IA
+
+URL: https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Méthode, agents, organisation, management
+
+> Dans une journée, je travaille avec 20 à plus de 100 agents IA. Je n’en vois que trois ou quatre : ce sont eux qui gèrent tout le monde. Ça ne m’a pas enlevé du travail, ça l’a changé. Voilà mon organisation, ce qui marche, et ce que je n’ai pas encore réglé.
+
+## Une IA qui répond, une IA qui agit
+
+Je m’occupe de l’IA et de l’innovation chez TGV. Mon boulot de tous les jours, c’est de tout tester. Et tout tester, ça veut dire beaucoup de recherches, puis du développement, parce que tout est du code : une application sur un iPhone, ou juste une IA connectée à des mails.
+
+Sauf qu’on n’a pas de développeurs dans l’équipe. On a un tech lead, qui met la structure autour des agents. Et nous, on se concentre sur les idées et sur les problèmes à résoudre.
+
+Un exemple. Siri va pouvoir discuter directement avec les applications, donc il faut tester ce que ça donne avec la nôtre. On va d’abord voir les équipes pour choisir les cas d’usage : échanger son billet, refaire une recherche. Ensuite, les agents lisent la documentation d’Apple, vont chercher sur Reddit ce que les gens vivent vraiment, développent, et testent sur un téléphone branché à un ordinateur. L’IA fait 80 % du travail, et on prend les 20 % qui restent pour améliorer.
+
+Pour moi, le déclic date de novembre 2025. C’est là que je me suis dit : c’est bon, je peux vraiment lui laisser des tâches. Peut-être pas faites de la meilleure des façons, mais il va falloir qu’on structure.
+
+## Un chief of staff, puis des directeurs
+
+Quand je lance un projet, je ne découpe rien. Je donne le gros paquet à un seul agent, que j’appelle le chief of staff. Lui n’a qu’un droit : lancer des agents, qui eux-mêmes vont lancer des agents.
+
+C’est comme une entreprise. Il y a le grand directeur, à qui je donne toutes mes infos. Il a ses directeurs, et eux ont leurs équipes. Moi, je parle au premier, et à ses directeurs si j’en ai besoin. Plus bas, je peux aller voir, mais ce n’est pas une bonne idée : c’est comme un grand patron qui va corriger quelqu’un dans une équipe sans savoir sur quoi il travaille.
+
+  
+    moi
+  
+  
+  
+    chief of staff
+  
+  
+  
+  
+  
+    directeur
+  
+  
+    directeur
+  
+  
+    directeur
+  
+  
+  
+    leurs équipes : je ne les vois pas
+  
+
+Un agent qui fait tout d’un coup, il ne fera pas tout. Ce n’est pas possible. Moi, je veux une équipe d’agents qui fait tout d’un coup. C’est là qu’on a de la qualité.
+
+## Des agents tout neufs
+
+PPC m’a demandé si mes agents me mentent, s’ils me font croire que c’est réussi pour me faire plaisir. Ça arrive avec une seule IA qui bosse depuis trois ou quatre jours sur le même projet. À un moment, elle n’a plus de place, elle n’a plus de cerveau. (Elle est en burn-out.)
+
+Donc mes agents changent toutes les trois ou quatre heures. Leur travail est gardé, mais un nouveau arrive, tout propre. Il n’a pas d’ego, il n’a pas d’histoire avec le voisin. Et quand il touche à un sujet qui n’est pas le sien, il écrit à l’agent d’à côté.
+
+Mon problème maintenant, c’est l’inverse : j’ai plus que ce que j’ai demandé. Comme je lance plein d’experts, ils remplissent tous les trous. Je découvre des pages, des fonctions, des trucs super malins, parfois pendant que je présente le projet.
+
+## Le soir, on nettoie
+
+Tous les soirs, je lance des agents pour la qualité : le code, la sécurité, les données personnelles, les serveurs. C’est long, et ça ne demande pas mon œil. Je leur donne une heure de fin : à 7 h 30, tout le monde doit avoir fini.
+
+Le matin, je relis, je note tout, je relance. Dans les transports, ça continue de tourner.
+
+Le but, ce n’est plus de dire « on peut développer ». C’est de dire « on peut développer en qualité ». Tout le monde peut faire du développement. La différence, ce sont les scénarios. Toi, devant ton ordinateur, tu as ton scénario. Les gens n’auront jamais le même. Il faut tous les jouer.
+
+Et il faut que ça se voie. On ne veut pas faire une boîte noire : tout est documenté, et les équipes concernées peuvent aller vérifier.
+
+## C’est du management
+
+Les agents m’ont ajouté un travail : manager, et surtout structurer le management. C’est comme si tu étais tout le temps en formation pour apprendre à manager.
+
+Quand un agent rate, c’est souvent parce que je n’ai pas été assez précis. J’ai donc des agents qui relisent mes échanges avec les autres. Si je corrige toujours la même chose, la règle est ajoutée au départ, et je n’ai plus à la redire. Sur le développement, on se comprend très bien. Quand un agent répond à des mails en mon nom, pas encore : il lui arrive de poser une question, de se rendre compte qu’il a fait une bêtise, et d’en poser une autre. (Tout n’est pas réglé.)
+
+Et je garde la main sur une chose : le design. Ce n’est jamais pile comme je le veux, alors je vérifie moi-même.
+
+## Par quoi commencer
+
+Si vous vous lancez dans une grande entreprise, trouvez un projet où ça marche bien, équipez-vous pour le faire de façon sécurisée, et testez. Mais ne mettez pas une personne : mettez deux équipes. Une qui va à fond. Une autre qui regarde ce que fait la première et qui l’analyse. Mettez le même budget pour tester que pour analyser ce qui est testé. Nous, on n’a pas pu le faire, mais n’importe quel gros projet devrait commencer comme ça.
+
+Pour prendre en main nos agents, il faut une à deux semaines. Le plus dur est ailleurs. Savoir parler avec une IA, ça ne vaut rien : tout le monde peut le faire. Ce qui compte, c’est de savoir expliquer le résultat final.
+
+« Je veux un site pour gérer les fiches de salaire », non. « Je veux un site qui aide les gens de mon équipe qui ont du mal à lire leur fiche de salaire, avec des camemberts, et qui leur dit quand leur bonus arrive », là, oui.
+
+Ça, pour moi, ça ne s’apprend que par l’expérience. J’ai développé plein d’apps. Il y en a de complètement nulles, et certaines qui sont quand même plutôt cool. Faites un site pour vos parents, pour votre GoPro, pour vos contrats. On apprend ultra bien quand c’est personnel.
+
+Cet article reprend ce que j’ai raconté dans [le podcast Connected Mate du 24 octobre 2026](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management).
+
+---
+
+# Chez TGV, ceux qui ne codent pas créent leurs applications
+
+URL: https://cormeraie.fr/fr/posts/non-developpeurs-creent-leurs-applications/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Retour d’expérience, vibe coding, agents de code, grand groupe
+
+> Avec le programme Vibe Creators, des équipes de TGV qui ne savent pas coder créent leurs applications internes avec des agents de code. Lancé en juin 2026, il a donné 38 à 40 applications en six mois, selon Alliancy. Voilà la méthode, et qui fait quoi.
+
+## Des créateurs, pas des développeurs
+
+Je suis Responsable IA & Innovation chez TGV Europe, à la SNCF. Avec Damien Wattez, directeur IA et Innovation de TGV, et notre équipe, on a voulu que les métiers fabriquent eux-mêmes les outils dont ils ont besoin.
+
+Le programme s’appelle Citizen Creators. Ceux qui y créent leurs applications, ce sont les Vibe Creators, et c’est sous ce nom que la presse en parle.
+
+Le mot compte. Comme je l’ai dit au salon FOST le 1er décembre 2026, on ne parle pas de vibe coders, mais de créateurs. Si vous voulez développer des logiciels, vous n’avez pas besoin de vous mettre dans la peau d’un développeur.
+
+## Qui fait quoi
+
+Il y a deux profils, et des agents entre les deux.
+
+| Qui | Son rôle | Part du travail |
+| --- | --- | --- |
+| Le créateur, souvent un product owner | Il connaît son métier. Il décrit son besoin et pilote l’application. | 15 % |
+| Les agents IA | Un pour le design, un pour le code, un pour les bugs. | 80 % |
+| Le tech lead | Il connaît le système d’information. Il vérifie et met en production. | 5 % |
+
+Ces parts sont celles qu’Alliancy a publiées en décembre 2026. Dans l’ordre, ça se passe comme ça :
+
+1. Le créateur définit son besoin.
+2. Le tech lead l’adapte aux contraintes de la maison.
+3. Les agents développent l’application de manière autonome.
+4. Le créateur reprend la main et demande ses modifications, avec des commentaires laissés directement dans la plateforme.
+5. Le tech lead vérifie la qualité du code, puis fait la mise en production.
+
+## Pourquoi il fallait une plateforme
+
+Très vite, on a compris que générer du code avec l’IA ne suffisait pas. Il fallait que les product owners reprennent le contrôle des applications développées pour eux, sans avoir à maîtriser le code.
+
+Alors on a construit notre propre usine à logiciels, la Factory. On a d’abord beaucoup utilisé Cursor. Puis on est partis d’OpenCode, un agent de code open source, pour faire notre propre outil. Les règles de cybersécurité et de protection des données sont posées dès le départ. On choisit le modèle d’IA selon le besoin, par exemple Claude d’Anthropic, à travers des accès sécurisés. Selon Alliancy, les données de la SNCF restent sur ses propres infrastructures.
+
+Ça ne remplace pas les grands logiciels de l’entreprise. Ça sert à fabriquer les petits outils du quotidien, adaptés à chaque équipe.
+
+## Ce que ça donne
+
+- **38 à 40 applications** en six mois, d’après Alliancy (17 décembre 2026). La Revue du Digital en comptait 50 le 24 novembre.
+- **Environ 400 personnes** utilisent la plus populaire, TGV Studio, qui crée des images pour la communication.
+- **De deux heures à une semaine** pour une application, selon La Revue du Digital.
+- **310 milliards de tokens** consommés sur la plateforme depuis juin 2026, selon la même source.
+
+En décembre 2025, on en était à 9 milliards de tokens, et déjà sans développeurs dans l’équipe.
+
+## Ce que ça change
+
+Ce qui change, ce n’est pas seulement la manière de développer. C’est la place du product owner, qui devient créateur. Il fait évoluer son application lui-même, sans attendre un développeur ou un designer à chaque modification. (Le vrai sujet.)
+
+On a essuyé les plâtres. Aujourd’hui, on sait partir d’une page blanche, intervenir sur du code existant, et maintenir des projets en production avec l’IA. Reste le coût, qu’Alliancy pointe à juste titre : plus il y a d’applications, plus la facture de tokens compte.
+
+Si vous voulez faire pareil dans un grand groupe, mon conseil reste le même : trouvez un projet où ça marche bien, équipez-vous pour le faire de façon sécurisée, et testez.
+
+## Les sources
+
+- [Alliancy, 17 décembre 2026 : « Chez SNCF, l’IA ouvre la création logicielle aux non-développeurs »](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [La Revue du Digital, 24 novembre 2026 : « SNCF : l’IA va-t-elle bouleverser la manière de disposer des bons logiciels ? »](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+- [IT for Business, 18 décembre 2025 : « SNCF Voyageurs : comment TGV a fait de l’IA générative un accélérateur d’innovation »](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- [Mon post LinkedIn après notre présentation à l’ESSEC : « De la stratégie à la Factory »](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Pour la suite, je raconte [comment je manage 100 agents IA](/fr/posts/comment-manager-des-agents-ia/).
+
+---
+
+# Mes conférences sur le vibe coding et l’IA en entreprise
+
+URL: https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Conférences, conférences, vibe coding, adoption de l’IA
+
+> J’interviens à Paris et ailleurs, en français et en anglais, sur le vibe coding, les agents de code et l’adoption de l’IA en entreprise. Je ne suis pas consultant : je montre ce qu’on construit chez TGV. Voici où, quand, et sur quoi.
+
+## Où j’ai parlé
+
+| Date | Lieu | Sujet |
+| --- | --- | --- |
+| 1er décembre 2026 | Salon FOST, Paris | Vibe Creators : des salariés non développeurs créent leurs applications |
+| 1er décembre 2026 | GenerationAI, Paris | « The first real Vibe coding Platform inside a corporate? », avec Damien Wattez |
+| Octobre 2026 | ESSEC Business School | Développer 100 % de nos logiciels avec l’IA, avec Damien Wattez |
+| 30 septembre 2026 | Comet Explore | Table ronde « Passage à l’échelle : le vrai défi du Vibe Coding en entreprise » |
+| 21 septembre 2026 | GO Summit, Shanghai | Keynote sur l’IA |
+| 25 juin 2026 | Cursor Meetup Paris, avec Claude | Soirée accueillie par SNCF Voyageurs, dont je suis l’un des hôtes |
+| Décembre 2025 | Salon FOST, plateau IT for Business | Comment TGV a fait de l’IA générative un accélérateur, avec Damien Wattez |
+| Depuis novembre 2023 | CEDEP, Fontainebleau | Formations et ateliers IA pour L’Oréal, Renault, Safran, Nexus et Danske Bank |
+
+J’ai aussi donné des keynotes à l’INSEAD, chez CFAO et chez Nexus Automotive.
+
+[Alexandre Cormeraie en conférence devant la diapositive « How SNCF Uses AI to Boost Innovation with Coding Agents »]
+
+[Alexandre Cormeraie au pupitre du GO Summit, à Shanghai, le 21 septembre 2026]
+
+[Alexandre Cormeraie répond au micro pendant la table ronde Comet Explore sur le vibe coding en entreprise]
+
+## Ce que je raconte à un comité de direction
+
+**Faire, acheter ou s’associer.** Quand chaque métier peut créer ses propres outils depuis une plateforme commune, on ne choisit plus ses logiciels de la même façon.
+
+**Le vibe coding ne suffit pas.** Générer du code, c’est facile. Le mettre en production dans un grand groupe, c’est une organisation : un créateur, des agents, un tech lead qui valide. Je détaille tout dans [Chez TGV, ceux qui ne codent pas créent leurs applications](/fr/posts/non-developpeurs-creent-leurs-applications/).
+
+**Manager des agents.** Je travaille avec 20 à plus de 100 agents dans une journée. C’est devenu un travail de manager, et je raconte [comment je m’y prends](/fr/posts/comment-manager-des-agents-ia/).
+
+**Faire adopter l’IA.** Ce qu’on loue, ce qu’on partage, ce qu’on garde, et pourquoi il faut montrer avant d’expliquer. C’est dans [Faire adopter l’IA dans une grande entreprise](/fr/posts/faire-adopter-ia-grande-entreprise/).
+
+## M’inviter
+
+Écrivez-moi à [bonjour@cormeraie.fr](mailto:bonjour@cormeraie.fr) ou sur [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/). Les autres formats sont sur [la page keynotes de Connected Mate](https://connectedmate.com/fr/keynotes/).
+
+## Les sources
+
+- [Alliancy : Vibe Creators présenté au salon FOST le 1er décembre 2026](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [Programme de GenerationAI Paris, 1er et 2 décembre 2026](https://paris.generationaiconf.com/program)
+- [Mon post après la présentation à l’ESSEC](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+- [Cursor Meetup Paris, 25 juin 2026](https://luma.com/cursor-rc37)
+- [IT for Business : l’interview au salon FOST, décembre 2025](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+---
+
+# Comment on a monté une équipe IA chez TGV, sans développeurs
+
+URL: https://cormeraie.fr/fr/posts/monter-une-equipe-ia-grand-groupe/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Méthode, équipe IA, organisation, grand groupe
+
+> Pour monter une équipe IA appliquée dans un grand groupe, prenez des gens qui connaissent le produit, un tech lead, et construisez vous-mêmes. Chez TGV, on n’a pas de développeurs dans l’équipe. Dès qu’un cas d’usage arrive, on code un prototype et on le montre.
+
+## La méthode en cinq points
+
+Je suis Responsable IA & Innovation chez TGV Europe, dans la direction IA et Innovation que mène Damien Wattez. Voilà comment on fonctionne :
+
+1. **Des profils touche-à-tout**, qui savent décrire le produit qu’ils veulent.
+2. **Un tech lead**, pour l’expertise et la structure.
+3. **Des product owners qui testent** les nouvelles technologies eux-mêmes.
+4. **Un prototype tout de suite**, montré aux équipes.
+5. **Une direction qui choisit** ce qu’on fait, avec la cybersécurité et la DSI dans la boucle.
+
+Voilà ce que ça change par rapport à une organisation classique :
+
+| | Souvent | Chez nous |
+| --- | --- | --- |
+| Qui teste une nouveauté | Les développeurs | Les product owners |
+| Un cas d’usage arrive | Un cycle complet de développement | Un prototype dans la foulée, puis une démo |
+| Les prestations externes | Beaucoup | Deux en deux ans et demi |
+
+Ce tableau résume ce qu’on a raconté à IT for Business en décembre 2025.
+
+## Qui mettre dans l’équipe
+
+PPC m’a demandé, dans notre podcast, ce qu’une entreprise devrait regarder pour trouver quelqu’un capable de mener ce type de projet. Ma réponse : un touche-à-tout. Quelqu’un qui n’a pas été que développeur, que designer ou que chef de projet. Quelqu’un d’ouvert, qui se dit que tout est faisable. Trop de connaissances, ça enferme : on se met des œillères.
+
+On n’avait pas de développeurs, et il fallait avancer. On s’est aussi rendu compte que, quand il y en avait dans les équipes, les meilleurs résultats ne venaient pas d’eux. Ils venaient des gens qui pensaient plus au produit final.
+
+Il y a ceux qui se disent que l’IA va les aider à faire le résultat, et ceux qui se disent que l’IA va faire le résultat. Moi, je fais partie des seconds. Quand on pense seulement « elle va m’aider », on voit les choses en plus petit. (Je ne suis pas développeur.)
+
+Il faut quand même une vraie expertise à côté. Je vais voir notre tech lead, et il m’accompagne. L’IA commence à être très bonne, elle n’est pas encore incroyable.
+
+## Les product owners testent en premier
+
+On n’attend pas que des développeurs essaient les nouvelles technologies. Ce sont les product owners qui s’en chargent : des gens qui ont compris la stratégie de l’innovation pour TGV, et qui savent où il faut amener les produits. Un nouveau kit de développement sort ? Ils l’intègrent directement.
+
+C’est comme ça qu’on a pu adopter sans délai le MCP, le protocole qui relie une IA à des outils. Une structure classique aurait relancé un cycle complet de développement.
+
+## Montrer avant d’expliquer
+
+« Zéro slide », a écrit IT for Business à notre sujet. Quand un cas d’usage émerge, on code un MVP, une première version minimale, et on fait la démo aux équipes. Damien l’explique comme ça : « Les changements de paradigme sont tels qu’il faut réellement être dans l’exemple avant tout. »
+
+Dès décembre 2023, par exemple, on a branché l’IA d’OpenAI sur les systèmes de réservation, pour tester l’achat d’un billet à la voix.
+
+Pour une application interne, je demande aux équipes de m’envoyer des vocaux et tous leurs documents. Je fais la première version, puis elles la modifient elles-mêmes. Et je ne vise pas la perfection : je demande à mes agents un 8 sur 10. S’ils cherchent le 10, ils rajoutent plein d’éléments. Un 8 sur 10, c’est beaucoup plus simple à amener ensuite jusqu’au 10.
+
+Petit à petit, on embarque les gens, parce qu’ils voient tout de suite la valeur concrète.
+
+## Presque pas d’agences
+
+Les directions IA et Innovation coûtent souvent très cher, avec beaucoup de prestations externes. On a pris le contre-pied : en décembre 2025, après deux ans et demi d’existence, on n’avait confié que deux missions à des agences. Tout le reste a été développé en interne, avec l’IA.
+
+Ça ne veut pas dire que c’est gratuit. Pour construire la Factory, notre usine à logiciels, et ses applications, on a consommé plus de 240 milliards de tokens en trois mois.
+
+Ce qu’on y gagne, c’est de comprendre. On fait de la recherche et développement sur des choses utiles. On commence par des outils internes qui ne sont ni sensibles ni vitaux, ceux que les équipes n’ont jamais eus parce que c’était trop cher ou pas prioritaire. Certaines suivaient leur to-do list dans un Excel, des mails ou un groupe Teams.
+
+## Avoir la maison avec soi
+
+Il faut autour de vous une organisation qui accepte le projet. Chez nous, ça tient à trois choses :
+
+- **Un choix.** Les métiers proposent des applications, et la direction dit ce qu’on fait, ce qu’on ne fait pas, et pourquoi. Beaucoup d’équipes ont les mêmes besoins : quand un outil peut servir à d’autres, mon équipe le reprend et le redéveloppe pour plusieurs directions.
+- **Un seul endroit.** Le code généré par l’IA est regroupé dans un bac à sable. Pour la DSI, c’est aussi de la recherche : elle voit ce qui se passe.
+- **Rien de caché.** Les équipes cybersécurité, RGPD et DevOps et les architectes de la DSI ont une adresse à eux pour suivre ce qu’on fait. Et on essaie de rendre ça agréable pour eux.
+
+Le partage du travail entre le créateur, les agents et le tech lead, je le détaille dans [Chez TGV, ceux qui ne codent pas créent leurs applications](/fr/posts/non-developpeurs-creent-leurs-applications/).
+
+## Ce que je ferais autrement
+
+La Factory, je l’ai construite en solo tout l’été 2026. Ça va vite, et on n’est pas ralenti par les réunions. Mais on a la tête dans le guidon. J’aurais sûrement dû faire appel à des équipes plus tôt, pour mieux penser le sujet. Ça aurait pris plus de temps, et on ne l’aurait pas sorti directement.
+
+Il nous manque aussi quelqu’un dont le travail serait, tous les jours, de s’assurer que nos organisations d’agents fonctionnent bien. Dans une petite structure, il faut faire des choix : avancer sur les projets, ou passer des mois à structurer ses outils. Nous, on fait les deux en même temps.
+
+Si vous partez de zéro, lancez dès maintenant une équipe sur un sujet interne, et une autre qui analyse ce qu’elle fait. J’explique pourquoi, et comment je m’organise au quotidien, dans [Comment je manage 100 agents IA](/fr/posts/comment-manager-des-agents-ia/).
+
+Je ne dis pas que c’est la meilleure façon de faire. C’est mon expérience, et la plus grosse erreur, pour moi, ce serait de ne pas la partager.
+
+## Les sources
+
+- [Podcast Connected Mate, 10 octobre 2026 : « 240 milliards de tokens pour construire une vraie usine IA »](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia)
+- [Podcast Connected Mate, 24 octobre 2026 : « Agents IA : moins de tâches, plus de management ? »](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management)
+- [IT for Business, 18 décembre 2025 : « SNCF Voyageurs : comment TGV a fait de l’IA générative un accélérateur d’innovation »](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+---
+
+# Combien coûte le code par IA
+
+URL: https://cormeraie.fr/fr/posts/combien-coute-le-code-par-ia/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Budget, tokens, budget, agents de code
+
+> En décembre 2025, on parlait de 9 milliards de tokens chez TGV. Un an plus tard, on compte en centaines de milliards. Ce que j’en retiens : le nombre de tokens impressionne, mais il ne donne pas le prix. Ce qui compte, c’est quels tokens, sur quel modèle, et pour quel résultat.
+
+## Un token, trois prix
+
+Un token, c’est un petit morceau de texte. L’IA lit des tokens et elle en écrit. En entreprise, on paye au token, et il y a trois prix à connaître :
+
+- **L’entrée** : tout ce que l’IA lit. Votre demande, les règles, le code, la documentation.
+- **La sortie** : tout ce qu’elle écrit. C’est le plus cher, cinq fois le prix de l’entrée chez Anthropic.
+- **Le cache** : ce qu’elle a déjà lu juste avant et qu’elle relit. C’est le moins cher, de 10 à 40 fois moins que l’entrée selon le modèle, toujours chez Anthropic.
+
+OpenAI et Google affichent les mêmes trois lignes, avec leurs propres prix.
+
+Le cache change tout, parce qu’un agent relit sans arrêt. À chaque étape, il reprend la conversation, les règles et les fichiers déjà ouverts.
+
+## Le même travail, trois factures
+
+Prenons un petit exemple inventé. Un agent corrige un bug en 20 étapes. À chaque étape, il relit 50 000 tokens et il en écrit 1 000. Au total, ça fait 1 020 000 tokens. Voici la facture aux prix publics d’Anthropic du 30 décembre 2026 :
+
+| Même nombre de tokens | Lecture | Écriture | Total |
+| --- | --- | --- | --- |
+| Claude Opus 5.6, sans cache | 4,00 $ | 0,40 $ | **4,40 $** |
+| Claude Opus 5.6, avec cache | 0,44 $ | 0,40 $ | **0,84 $** |
+| Claude Haiku 5.5, avec cache | 0,016 $ | 0,010 $ | **0,03 $** |
+
+Le détail de la deuxième ligne : 50 000 tokens mis en cache à 5 $ le million, puis 950 000 relus à 0,20 $ le million, et 20 000 écrits à 20 $ le million.
+
+C’est simplifié. En vrai, la conversation grossit à chaque étape, et un petit modèle peut rater là où un grand réussit. Mais le même nombre de tokens peut coûter cinq fois moins cher, ou cent fois moins. Un total de tokens, tout seul, ne dit donc pas combien on a payé.
+
+## De 9 milliards à des centaines de milliards
+
+Plusieurs chiffres circulent sur nous. Ils ne mesurent pas la même chose, et ils ne s’additionnent pas.
+
+| Source | Ce qui est compté | Tokens |
+| --- | --- | --- |
+| IT for Business, 18 décembre 2025 | Notre équipe, avec l’outil Cursor | 9 milliards |
+| Podcast Connected Mate, 10 octobre 2026 | Moi, en trois mois, pour construire la Factory | 240 milliards |
+| La Revue du Digital, 24 novembre 2026 | La plateforme, depuis juin 2026 | 310 milliards |
+| Alliancy, 17 décembre 2026 | L’équipe TGV, sur toute l’année 2024, puis 2025 | 7,8 milliards, puis 17 milliards |
+| Alliancy, 17 décembre 2026 | L’équipe TGV, depuis le lancement de Vibe Creators | Entre 240 et 325 milliards |
+
+Vous ne trouverez pas dans cet article ce que paye la SNCF. Et ces totaux ne permettent pas de le calculer : il manque la part de cache, les modèles utilisés et les contrats. (Pas de montant ici.)
+
+Même mon chiffre de 240 milliards n’est pas super précis, je l’ai dit dans le podcast : tout n’est pas suivi.
+
+## Où partent les tokens
+
+La [Factory](/fr/posts/non-developpeurs-creent-leurs-applications/), c’est la plateforme où des équipes de TGV modifient elles-mêmes leurs applications. Pour en arriver là, il a fallu préparer les serveurs, y déplacer les applications qui existaient déjà, puis créer tout ce qui les relie : la connexion, les services d’IA, le support, la mesure d’audience. Et après seulement, la Factory elle-même.
+
+Et je ne demande pas « fais-moi une application » à une seule IA. Une rédige les spécifications, une autre regarde la cybersécurité, une autre lit les règles de la DSI, une autre fait l’interface. Chacune lit avant d’écrire. Entre 45 et 60 agents par jour à cette période, et ça tournait aussi la nuit.
+
+Il y a eu des pertes, sans aucun doute. PPC m’a demandé quelle part était du travail utile, des essais ou des erreurs. Je n’ai pas su répondre : pour avoir ces statistiques, il aurait fallu les prévoir dès le début.
+
+## Ce qui fait baisser la facture
+
+**Choisir qui a droit à quel modèle.** Tout le monde n’a pas besoin du plus puissant. Il va falloir décider quel modèle on donne à qui, pour les coûts et pour la sécurité.
+
+**Donner la bonne documentation, et seulement celle-là.** Un agent qui travaille sur une application n’a pas à lire la documentation des autres. Il cherche moins, il reste concentré.
+
+**Lancer deux agents sur la même tâche.** Vous comparez les résultats, et vous voyez lequel coûte le moins cher chez vous, avec vos règles.
+
+**Faire parler les agents plus court.** On a un mode « homme des cavernes » : on enlève les déterminants et les adjectifs. Si deux agents se parlent comme ça sur un sujet compliqué, le risque qu’ils se comprennent mal devient trop grand. (À doser.)
+
+**Ne pas économiser sur la vérification.** Quand on croit que c’est bon, ça vaut quand même le coup de lancer un agent de plus pour contrôler.
+
+## Un abonnement n’est pas un budget
+
+Beaucoup de gens se font une idée du prix avec leur abonnement personnel. Pour moi, un abonnement, ce n’est pas le vrai prix. C’est très bien pour apprendre. Mais en entreprise, on paye au token, ce ne sont pas les mêmes contrats, et ça peut monter très vite.
+
+Ça change aussi la ligne du budget. Avant, il y avait les licences et le développement. L’IA, elle, tombe avec l’hébergement, dans ce que l’informatique dépense pour faire tourner les choses. Je l’écrivais dans [Le vibe coding n’était qu’un début](/fr/posts/le-vibe-coding-netait-quun-debut/) : il va falloir que le directeur financier déplace les lignes, moins de budget de développement, plus de budget informatique.
+
+## Par quoi commencer
+
+1. Suivez les tokens dès le premier jour, par application et par modèle, en séparant l’entrée, la sortie et le cache.
+2. Regardez le coût d’une tâche terminée, essais ratés compris. Le total de tokens ne suffit pas.
+3. Fermez ce qui ne sert pas. Des applications qui s’empilent, ce sont des tokens dépensés sans que personne ne tienne le fil.
+4. Partagez vos erreurs. On a sûrement consommé trop de tokens, des fois. Si on le raconte, les prochains peuvent l’éviter.
+
+## Les sources
+
+- [Podcast Connected Mate, 10 octobre 2026 : « 240 milliards de tokens pour construire une vraie usine IA »](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia)
+- [Podcast Connected Mate, 4 juillet 2026 : « Futur de l’IA, futur immédiat »](https://podcast.ausha.co/connectedmate/futur-de-l-ia-futur-immediat-soyez-pret-pour-la-rentree), sur les abonnements et le choix des modèles
+- [IT for Business, 18 décembre 2025 : « SNCF Voyageurs : comment TGV a fait de l’IA générative un accélérateur d’innovation »](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- [La Revue du Digital, 24 novembre 2026 : « SNCF : l’IA va-t-elle bouleverser la manière de disposer des bons logiciels ? »](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+- [Alliancy, 17 décembre 2026 : « Chez SNCF, l’IA ouvre la création logicielle aux non-développeurs »](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- Prix officiels, consultés le 30 décembre 2026 : [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [Google](https://aistudio.google.com/docs/pricing)
+
+Pour la suite, je raconte [comment je manage 100 agents IA](/fr/posts/comment-manager-des-agents-ia/).
+
+---
+
+# Un serveur MCP dans un grand groupe : par où commencer
+
+URL: https://cormeraie.fr/fr/posts/serveur-mcp-grand-groupe/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Retour d’expérience, mcp, grand groupe, open data
+
+> Un serveur MCP, c’est une prise entre vos services et les IA : ChatGPT, Claude ou une autre s’y branchent pour consulter vos données ou faire une action. Chez TGV, on a commencé par le moins risqué, l’Open Data. Voilà comment, et ce que j’en retiens si vous hésitez à en créer un.
+
+## Un serveur MCP, en clair
+
+Une IA seule ne connaît pas vos horaires, vos stocks ou vos dossiers. Pour répondre juste, il faut qu’elle aille les chercher chez vous.
+
+MCP veut dire Model Context Protocol. C’est un standard ouvert, proposé par Anthropic en novembre 2024, puis adopté par OpenAI et Google. Sa documentation le compare à l’USB-C : une seule forme de prise, pour brancher des IA différentes sur des services différents.
+
+Le serveur MCP, c’est la prise de votre côté. Il annonce à l’IA ce qu’elle a le droit de faire :
+
+- **consulter** une information, par exemple un document ou un calendrier ;
+- **agir**, par exemple chercher un vol ou envoyer un message.
+
+L’IA choisit l’outil selon la demande, votre serveur l’exécute et renvoie la réponse. Ce que vous n’avez pas mis dans le serveur, l’IA ne peut pas l’y trouver.
+
+## Comment il est arrivé à la SNCF
+
+Je suis Responsable IA & Innovation chez TGV Europe. À ma connaissance, le serveur de notre équipe est le premier serveur MCP du groupe SNCF. Il est connecté à l’Open Data, c’est-à-dire aux données que la SNCF met déjà à disposition du public.
+
+Christophe Huchon, responsable de projet dans notre direction de l’innovation, a présenté le projet au salon Data de Nantes en septembre 2025. LeMagIT en a raconté les étapes :
+
+1. **Un prototype en sept semaines**, avec des étudiants de CentraleSupélec, sur les données TGV seulement.
+2. **Trois mois de consolidation en interne**, à trois : deux profils fonctionnels et un technicien. C’est là que les demandes à la voix sont arrivées.
+3. **L’élargissement ensuite** : toute la grande vitesse, puis les autres trains, puis les prix en temps réel.
+
+Le choix important, c’est ce qu’on a laissé dehors. Le serveur n’était pas relié aux systèmes de vente, jugés beaucoup plus sensibles. Si vous demandiez un prix, vous aviez une fourchette, pas le tarif exact.
+
+## Puis SNCF Connect dans ChatGPT
+
+En avril 2026, SNCF Connect & Tech a lancé son application dans ChatGPT, qui s’appuie elle aussi sur un serveur MCP. C’est leur application, et mon équipe les a accompagnés.
+
+Vous décrivez votre trajet avec vos mots, vous comparez les trains et les tarifs dans la conversation. Au lancement, c’était pour un seul voyageur et un aller simple, et l’achat se terminait chez SNCF Connect.
+
+Les deux projets ont commencé sans faire payer dans l’IA. Je l’écrivais déjà en août : vous avez plein de choses à faire faire par vos clients avant d’en arriver au transactionnel. Avancez sur le reste. (Le transactionnel, c’est le mur où tout le monde s’arrête.)
+
+## Faut-il en créer un ?
+
+Avant de vous lancer, quatre questions :
+
+| La question | Ce qu’elle change |
+| --- | --- |
+| Est-ce que vos clients ou vos équipes posent déjà ces questions à une IA ? | Sinon, vous construisez une prise où personne ne se branche. |
+| Avez-vous des données déjà publiques et propres ? | C’est le meilleur départ. Si la donnée est fausse, la réponse le sera aussi. |
+| L’IA doit-elle consulter, ou agir ? | Commencez par consulter. Une action demande des droits, un accord de l’utilisateur et des contrôles. |
+| Qui s’en occupe après le prototype ? | Il faut quelqu’un pour la sécurité, la qualité des réponses et les évolutions. |
+
+Sur la sécurité, la documentation officielle est claire : le protocole ne peut pas imposer lui-même les règles. L’accord de l’utilisateur, les droits d’accès et la protection des données restent à la charge de ceux qui construisent.
+
+Si vos réponses tiennent debout, prenez un petit périmètre, sans donnée sensible, et testez-le avec de vraies questions.
+
+## Les sources
+
+- [LeMagIT, 15 janvier 2026 : « Open Data et IA : la SNCF prend son billet pour MCP »](https://www.lemagit.fr/etude/Open-Data-et-IA-la-SNCF-prend-son-billet-pour-MCP)
+- [IT for Business, 18 décembre 2025 : « SNCF Voyageurs : comment TGV a fait de l’IA générative un accélérateur d’innovation »](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355), qui raconte notre adoption de MCP
+- [TourMaG, 24 avril 2026 : SNCF Connect & Tech lance une application sur ChatGPT](https://www.tourmag.com/SNCF-Connect-Tech-lance-une-application-sur-ChatGPT_a131511.html)
+- [Le Monde Informatique, 12 mai 2026 : « Une application SNCF de recherche de billets de train dans ChatGPT »](https://www.lemondeinformatique.fr/donnees-ia/2026-05-12-une-application-sncf-de-recherche-de-billets-de-train-dans-chatgpt)
+- Documentation officielle de MCP, en anglais : [présentation](https://modelcontextprotocol.io/docs/getting-started/intro), [ce que fait un serveur](https://modelcontextprotocol.io/docs/learn/server-concepts), [sécurité](https://modelcontextprotocol.io/specification/latest)
+
+Pour la suite, j’explique pourquoi MCP est [une nouvelle plateforme à préparer](/fr/posts/preparez-vous-a-la-nouvelle-plateforme/).
+
+---
+
+# Design engineer : quand la même personne dessine et livre
+
+URL: https://cormeraie.fr/fr/posts/design-engineer-designer-qui-code-avec-ia/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Métier, design engineer, design, agents de code
+
+> Un design engineer, c’est quelqu’un qui dessine une interface et qui la livre, en vrai, dans le code. Avant, il fallait savoir faire les deux métiers. Avec des agents de code, je peux dessiner et publier sans être développeur. Ça enlève beaucoup d’allers-retours. Ça n’enlève pas le besoin d’être deux.
+
+## Design engineer, ça veut dire quoi
+
+Une définition simple vient de [Vercel](https://vercel.com/blog/design-engineering-at-vercel), qui a une équipe dédiée. Ses design engineers mélangent le sens du beau et la technique, pour comprendre un problème, puis dessiner, construire et livrer la solution de façon autonome.
+
+En français, on le traduit parfois par « ingénieur de conception ». On cherche aussi « développeur designer ». Le plus simple, c’est de regarder ce que chacun rend à la fin :
+
+| Qui | Ce qu’il rend |
+| --- | --- |
+| Le designer | Une maquette, que quelqu’un d’autre va construire |
+| Le développeur | Du code, souvent à partir de la maquette d’un autre |
+| Le design engineer | L’écran qui marche, dessiné et construit par la même personne |
+
+## Moi, je suis arrivé par l’autre porte
+
+Chez Vercel, l’équipe sait écrire du code de production. Moi, je ne suis pas développeur. Dans [le podcast Connected Mate du 15 mars 2026](https://podcast.ausha.co/connectedmate/vibe-coding-creer-sans-savoir-coder), on me présente comme je me vois : un créateur.
+
+Par contre, le design, j’adore. Il m’arrive de payer une application juste parce que je la trouve magnifique et que je veux voir ses animations. J’ai plein de captures d’écran. Sur X, mon fil, c’est uniquement des projets open source et des designers.
+
+Avec Connected Mate, je conçois et je publie seul, avec l’IA, des applications pour iPhone et Mac. [Dys Keyboard](https://apps.apple.com/app/id6765560844), par exemple, est un clavier pensé pour la dyslexie : chaque famille de lettres a sa couleur, et les touches sont plus larges. Là, le design n’est pas une couche posée à la fin. C’est le produit.
+
+Je ne suis pas un cas isolé. Dans [une enquête de Designer Fund et Foundation Capital](https://designerfund.com/blog/ai-in-design-2026) auprès de plus de 900 designers, publiée en 2026, la moitié disent avoir déjà mis en production du code généré par l’IA.
+
+## Ce qui change quand on dessine et qu’on livre
+
+**On corrige la vraie application.** Quand une maquette passe de main en main, il faut tout expliquer. Là, je regarde l’écran qui tourne et je dis ce qui ne va pas. C’est l’idée d’[Annotate Kit](https://connected-mate.github.io/annotate-kit/), un outil de Connected Mate : on montre l’élément, on dit quoi changer, et l’agent reçoit la demande avec le bon endroit dans le code.
+
+**Le travail se déplace vers la fin.** Je donne tout à mes agents, et je sais qu’ils feront 80 % du boulot. Mais sur le design, ce n’est jamais pile-poil comme je le souhaite. Les petites animations, les trucs très précis, je les vérifie moi-même.
+
+**Il faut savoir ce qu’on veut.** L’agent construit ce qu’on lui décrit. À moi de savoir que ce bouton-là va ici, parce qu’il amène à l’étape d’après. Ça, pour moi, ça ne vient qu’avec l’expérience, y compris avec les applications nulles que j’ai faites.
+
+  
+    je dis ce que je veux
+  
+  
+  
+    les agents construisent
+  
+  
+  
+    je regarde le vrai écran
+  
+  
+  
+    je corrige
+  
+  
+  
+    un tech lead vérifie
+  
+  
+  
+    en ligne
+  
+
+Ce schéma, c’est la version entreprise, avec un tech lead avant la mise en ligne. On y vient.
+
+## Le piège du bel écran
+
+Je peux passer des heures à faire un super beau front, la partie qu’on voit. Mais derrière, les serveurs et les données, ce n’est pas mon métier. Si je ne mets pas autant de travail de ce côté-là, j’aurai un super bel écran, mais à quoi ça ressemblera derrière ?
+
+Le pire, c’est que ça passera. Les gens regardent l’écran, pas les lignes de code. Si ça rend bien, ils pensent que c’est propre.
+
+Donc plus je passe de temps sur le design, plus il me faut une organisation qui s’occupe de ce que je ne connais pas : la sécurité, les serveurs, les tests. J’ai des agents pour ça, et j’explique ailleurs [comment je les manage](/fr/posts/comment-manager-des-agents-ia/). Quand on se dit « c’est bon, ça l’a fait », ça vaut quand même le coup de lancer un agent de plus pour vérifier. Ça me coûtera peut-être un ou deux euros. (Un ou deux euros.)
+
+## Quand il faut encore être deux
+
+**Quand l’application touche au système d’une entreprise.** Chez TGV, on n’a pas de développeurs dans l’équipe, mais on a un tech lead. C’est cette personne qui vérifie le code avant la mise en production.
+
+**Quand personne ne peut expliquer le code.** Dans [Smashing Magazine](https://www.smashingmagazine.com/2026/04/production-ready-becomes-design-deliverable-ux/), Carrie Webster donne une règle simple aux designers : ne livrez jamais un code que vous ne comprenez pas. Pour quelqu’un qui n’est pas développeur, ça veut dire travailler avec quelqu’un qui le comprend.
+
+**Quand le défaut ne se voit pas.** Elle prend l’exemple d’un interrupteur très joli, mais impossible à utiliser au clavier ou avec un lecteur d’écran. Sur une capture, tout va bien.
+
+**Quand on a la tête dans le guidon.** J’ai construit la Factory, notre usine à logiciels, en solo tout l’été 2026. Ça va vite, mais j’aurais sûrement dû faire appel à des équipes plus tôt, pour mieux penser le sujet.
+
+Même chez Vercel, les design engineers travaillent avec des designers : l’un lance le dessin, et ils le terminent ensemble, dans Figma ou dans le code. Ce qui disparaît, c’est le moment où l’on se passe le dossier. Pas le collègue.
+
+## Si vous êtes designer, ou développeur
+
+1. Commencez par un petit projet personnel. Pour vos parents, pour votre GoPro. On apprend ultra bien quand ça nous touche.
+2. Corrigez sur l’application qui tourne, pas sur une image.
+3. Gardez vos heures pour les détails que l’agent rate.
+4. Avant de publier, faites vérifier ce que vous ne savez pas juger.
+
+C’est aussi comme ça qu’on travaille chez Connected Mate, où je tiens le design et le développement : [voilà comment se passe un projet](https://connectedmate.com/fr/agence-developpement-ia/).
+
+N’importe qui peut maintenant créer une application. Le bon logiciel, lui, vient toujours de quelqu’un qui va dans le détail, qui connaît son besoin et qui aime le design.
+
+## Les sources
+
+- [Podcast Connected Mate, 15 mars 2026 : « Vibe coding : créer sans savoir coder »](https://podcast.ausha.co/connectedmate/vibe-coding-creer-sans-savoir-coder)
+- [Podcast Connected Mate, 10 octobre 2026 : « 240 milliards de tokens pour construire une vraie usine IA »](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia), sur le bel écran et ce qu’il y a derrière
+- [Podcast Connected Mate, 24 octobre 2026 : « Agents IA : moins de tâches, plus de management ? »](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management), sur le design que je vérifie moi-même
+- [Vercel, 29 mars 2024 : « Design Engineering at Vercel »](https://vercel.com/blog/design-engineering-at-vercel) (en anglais)
+- [Designer Fund, 2026 : « AI in Design 2026 »](https://designerfund.com/blog/ai-in-design-2026) (en anglais)
+- [Smashing Magazine, 22 avril 2026 : l’article de Carrie Webster](https://www.smashingmagazine.com/2026/04/production-ready-becomes-design-deliverable-ux/) (en anglais)
+
+---
+
+# Une app iPhone dont l’IA reste sur le téléphone
+
+URL: https://cormeraie.fr/fr/posts/app-iphone-ia-locale/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Produit, IA locale, iPhone, Apple Foundation Models
+
+> Oui, on peut créer une app iPhone dont l’IA tourne sans cloud. Avec PPC, on l’a fait pour NoteTaker AI : elle enregistre une conversation, la transcrit et la résume sur le téléphone. Voilà ce que ça permet, ce que ça ne permet pas, ce que ça coûte, et quand je vous conseille de regarder plutôt du côté du cloud.
+
+## L’IA est déjà dans le téléphone
+
+D’habitude, quand une app fait un résumé avec l’IA, elle envoie votre texte à un serveur. Le serveur calcule, puis renvoie la réponse.
+
+Une IA locale fait ce calcul sur l’appareil. Sur les iPhone compatibles, Apple installe déjà un modèle de langage, celui d’Apple Intelligence. Depuis iOS 26, une app peut s’en servir grâce à un outil pour développeurs qui s’appelle Foundation Models.
+
+Notre idée de départ, avec PPC, était simple : pourquoi envoyer nos voix et nos réunions dans le cloud, alors que l’IA est déjà dans le téléphone ? C’est devenu [NoteTaker AI](https://connectedmate.com/fr/apps/notetaker-ai/). Elle utilise deux outils d’Apple :
+
+1. **Apple Speech** transforme la parole en texte.
+2. **Apple Foundation Models** corrige ce texte, le résume, et en sort les points clés et les actions à suivre.
+
+On peut aussi poser une question sur l’enregistrement, par exemple « quelles décisions ont été prises ? ». Là encore, la réponse est calculée sur l’iPhone.
+
+## Ce que ça permet
+
+- **Traiter des choses privées.** Une réunion, un entretien, une note personnelle : le contenu n’a pas besoin de partir chez un fournisseur d’IA.
+- **Fonctionner sans réseau**, une fois les modèles téléchargés.
+- **Se passer de compte et de clé.** L’utilisateur ouvre l’app et s’en sert.
+- **Faire des tâches précises sur un texte.** Apple cite le résumé, la correction, le classement, ou retrouver les personnes et les lieux dont on parle. Depuis iOS 27, le modèle comprend aussi les images.
+
+## Ce que ça ne permet pas
+
+**Tout lire d’un coup.** Le modèle de l’iPhone a une mémoire de travail courte : entre 4 000 et 8 000 tokens selon l’appareil et la version du système. Un token, c’est un petit morceau de mot. À 4 096 tokens, ça fait à peu près 12 000 à 16 000 caractères, et il faut y faire tenir la consigne, le texte et la réponse.
+
+Une longue réunion ne rentre pas. Alors on découpe la transcription en petits morceaux, on analyse chaque morceau, puis on reconstruit une vue d’ensemble. Une bonne partie du travail est là, dans tout ce qu’on met autour du modèle.
+
+**Bien raisonner.** Apple déconseille son modèle local pour le calcul, le code et la logique. Pour retrouver ce qui s’est dit dans une réunion, il est dans son rôle. Pour vérifier un budget, non.
+
+**Marcher sur tous les iPhone.** Il faut un iPhone 15 Pro, un iPhone 16 ou un modèle plus récent, avec Apple Intelligence activé. Un iPhone 15 normal ne suffit pas, même à jour.
+
+**Parler toutes les langues.** Apple Intelligence en prend 16 en charge, dont le français. Et la voix et le résumé n’ont pas les mêmes limites. NoteTaker AI transcrit par exemple l’arabe, le russe et le polonais, qui ne sont pas dans la liste d’Apple Intelligence. Avoir le texte dans une langue ne garantit pas d’avoir un bon résumé dans cette langue. (À tester dans votre langue.)
+
+## Ce que ça coûte
+
+Côté tokens, zéro. Apple ne met pas de limite d’usage à son modèle local, et il n’y a pas de facture à chaque résumé. C’est pour ça que NoteTaker AI peut être gratuite : pas de serveur d’IA à payer derrière.
+
+Pour comparer, prenons un exemple inventé. Une réunion fait 15 000 tokens de texte, et son résumé 1 000. Voici ce que coûterait un seul passage dans le cloud, aux prix publics d’Anthropic du 30 décembre 2026 :
+
+| Modèle | Une réunion | 10 000 réunions |
+| --- | --- | --- |
+| Modèle local de l’iPhone | 0 $ | 0 $ |
+| Claude Haiku 5.5 | 0,002 $ | 20 $ |
+| Claude Opus 5.6 | 0,08 $ | 800 $ |
+
+Le détail pour Opus : 15 000 tokens lus à 4 $ le million, soit 0,06 $, et 1 000 écrits à 20 $ le million, soit 0,02 $.
+
+Avec un petit modèle, le cloud n’est donc pas cher. Si votre seule raison de choisir le local est le prix des tokens, refaites le calcul. Dans le cloud, il faut aussi compter le serveur, la sécurité et la protection des données. Et si l’app est gratuite, la facture monte avec le nombre d’utilisateurs.
+
+Le local a ses coûts à lui :
+
+- **Du développement en plus**, pour découper, recoller et vérifier.
+- **Des tests à refaire.** Apple change le modèle avec certaines mises à jour. Il y en a déjà eu trois versions depuis iOS 26, et Apple demande de retester ses consignes à chaque fois.
+- **De la place sur le téléphone.** Apple Intelligence peut prendre jusqu’à 8 Go, ou 14 Go sur les modèles les plus puissants. C’est partagé entre toutes les apps.
+
+## Local ou cloud : comment choisir
+
+| Votre besoin | Par quoi commencer |
+| --- | --- |
+| Résumer, corriger ou classer un texte privé | Le modèle local |
+| Marcher en avion ou sans réseau | Le modèle local |
+| Lire de très longs documents d’un seul coup | Un modèle cloud |
+| Faire un raisonnement compliqué ou du code | Un modèle cloud |
+| Toucher des iPhone plus anciens, Android ou le web | Un modèle cloud |
+
+Il existe aussi un entre-deux. Depuis iOS 27, une app peut appeler un modèle plus grand d’Apple, sur ses serveurs Private Cloud Compute. Sa mémoire monte à 32 000 tokens. Apple ne fait pas payer les appels, mais réserve l’accès aux développeurs inscrits à son programme pour petites entreprises, avec moins de 2 millions de premiers téléchargements. Il faut du réseau, et chaque utilisateur a une limite par jour.
+
+Et les deux peuvent vivre dans la même app : le local pour le quotidien, le cloud pour les demandes difficiles. Dans ce cas, dites clairement à l’utilisateur ce qui part, où, et à quel moment.
+
+## Par quoi commencer
+
+1. Écrivez une seule tâche, en une phrase. « Résumer une réunion » suffit.
+2. Testez-la avec de vrais textes, dans votre langue, sur le moins puissant des iPhone que vous visez.
+3. Essayez tout de suite un texte très long. C’est là que la limite apparaît.
+4. Prévoyez l’écran de ceux qui n’ont pas le bon iPhone, ou qui n’ont pas activé Apple Intelligence.
+5. Passez au cloud si le résultat n’est pas assez bon, et seulement pour cette tâche-là.
+
+Le local marche aussi hors de l’iPhone, et avec d’autres modèles que celui d’Apple. [Better Dictate](https://connectedmate.com/fr/apps/better-dictate/), notre dictée pour Mac, fait tourner Whisper directement sur l’ordinateur.
+
+Si vous avez un projet de ce genre, c’est le travail qu’on fait chez Connected Mate, [notre agence de développement IA](https://connectedmate.com/fr/agence-developpement-ia/).
+
+## Les sources
+
+- [NoteTaker AI sur l’App Store](https://apps.apple.com/fr/app/id6760299554) : fonctions, langues, iOS 26 et Apple Intelligence nécessaires
+- [Podcast Connected Mate, 30 mai 2026 : « L’IA privée est déjà dans votre iPhone et vous ne l’utilisiez pas »](https://podcast.ausha.co/connectedmate/l-ia-privee-est-deja-dans-votre-iphone-et-vous-ne-l-utilisiez-pas), où on raconte avec PPC comment on a construit l’app
+- Documentation d’Apple pour les développeurs, en anglais : [ce que le modèle local sait faire](https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models), [les modèles et leur taille](https://developer.apple.com/documentation/foundationmodels/detecting-available-apple-foundation-models), [la limite de 4 096 tokens](https://developer.apple.com/documentation/technotes/tn3193-managing-the-on-device-foundation-model-s-context-window), [les versions du modèle](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel), [local ou serveur](https://developer.apple.com/documentation/foundationmodels/adding-server-side-intelligence-with-private-cloud-compute), [la transcription](https://developer.apple.com/videos/play/wwdc2025/277/)
+- [Apple : conditions d’accès à Private Cloud Compute](https://developer.apple.com/private-cloud-compute/), en anglais
+- [Assistance Apple : appareils, langues et stockage pour Apple Intelligence](https://support.apple.com/fr-fr/121115)
+- [Prix officiels d’Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), consultés le 30 décembre 2026
+
+Pour comprendre la facture quand on passe par le cloud, j’ai détaillé [combien coûte le code par IA](/fr/posts/combien-coute-le-code-par-ia/).
+
+---
+
+# Vibe coding en entreprise : du prototype à la mise en production
+
+URL: https://cormeraie.fr/fr/posts/vibe-coding-entreprise-prototype-production/
+Auteur: Alexandre Cormeraie · 2026-12-30 · Méthode, vibe coding, sécurité, mise en production
+
+> Pour mettre en production une application vibe codée, il faut un responsable côté métier, un responsable côté technique, une relecture du code, des données personnelles limitées au nécessaire, des tests faits par d’autres que vous, quelqu’un pour l’entretenir et un moyen de l’éteindre. S’il en manque un, gardez-la en prototype.
+
+## La liste, en une page
+
+Un prototype sert à montrer une idée. On l’ouvre, on fait la démo, on le referme. Le jour où des collègues s’en servent pour travailler, avec de vraies données, ce n’est plus la même chose : quelqu’un compte dessus.
+
+Avant d’ouvrir l’accès, je vous conseille de remplir ce tableau. Une ligne sans nom, c’est une ligne pas prête.
+
+| La question | Qui répond | Ce qu’il faut avoir en main |
+| --- | --- | --- |
+| 1. À quoi elle sert, et qui en répond ? | Le métier | Une phrase, deux noms |
+| 2. Que se passe-t-il si elle se trompe ? | Le métier et le tech lead | Un niveau de risque |
+| 3. Quelles données personnelles ? | Le métier et le délégué à la protection des données | La liste des données et leur durée |
+| 4. Est-elle sûre ? | Le tech lead et la cybersécurité | Une relecture du code et des accès |
+| 5. Est-ce qu’elle marche pour les autres ? | De vrais utilisateurs | Des scénarios joués, ratés compris |
+| 6. Qui s’en occupe dans six mois ? | Le métier et le tech lead | Un nom, un remplaçant, un budget |
+| 7. Comment on l’éteint ? | Le tech lead | Une marche à suivre, déjà essayée |
+
+## Ce que fait TGV, et ce que je conseille
+
+Je suis Responsable IA & Innovation chez TGV Europe. Voici ce que la presse a publié sur notre façon de faire :
+
+- **Un tech lead** vérifie la qualité du code et garde la responsabilité de la mise en production (Alliancy).
+- **La cybersécurité et la cellule RGPD** ont travaillé avec nous en amont, dès la conception du programme (Alliancy).
+- **Des guides** rappellent à l’IA les contraintes de cybersécurité et le RGPD pendant qu’elle code (La Revue du Digital).
+
+L’histoire complète est dans [Chez TGV, ceux qui ne codent pas créent leurs applications](/fr/posts/non-developpeurs-creent-leurs-applications/).
+
+Tout le reste de cet article, ce sont des conseils généraux, appuyés sur des sources publiques. Ce n’est pas la procédure interne de la SNCF.
+
+## 1. Une phrase et deux noms
+
+Écrivez en une phrase à quoi sert l’application, et pour qui. Si la phrase ne vient pas, c’est trop tôt.
+
+Ensuite, mettez deux noms. Côté métier, la personne qui dit ce que l’application doit faire. Côté technique, celle qui a le droit de dire non à la mise en production. L’IA ne peut être aucune des deux. Un agent peut écrire et vérifier, il ne peut pas être responsable.
+
+## 2. Trier selon le risque
+
+Toutes les applications ne méritent pas les mêmes contrôles. C’est ce que dit le NCSC, l’agence de cybersécurité britannique : plus l’enjeu est fort, plus il faut surveiller ce que l’IA produit.
+
+| Votre application | Ce que je ferais |
+| --- | --- |
+| Une démo, avec des données inventées | Laisser l’IA avancer. Ne pas la brancher sur le reste. |
+| Un petit outil interne, sans donnée sensible | Suivre les sept étapes, version courte. |
+| Des données personnelles, ou un accès aux systèmes de l’entreprise | Suivre les sept étapes en entier, avec la cybersécurité dès le début. |
+| Mots de passe, droits d’accès, données sensibles, sécurité des personnes | Confier cette partie à des spécialistes. Le vibe coding seul ne suffit pas. |
+
+Sur la dernière ligne, l’ANSSI, l’agence française, est plus stricte que les Britanniques : elle recommande fortement de ne pas utiliser l’IA générative pour écrire les parties qui gèrent l’authentification, le chiffrement, les droits d’accès ou les données sensibles. En pratique, branchez-vous sur la connexion de l’entreprise au lieu d’en faire fabriquer une.
+
+L’OWASP, une fondation de référence sur la sécurité des applications, déconseille aussi le vibe coding pour les fonctions complexes, les programmes critiques et ceux qui vont servir longtemps. Un prototype qui devient indispensable change donc de catégorie : refaites le tri à chaque fois que l’usage change.
+
+## 3. Les données personnelles
+
+Un nom, un mail, un numéro de téléphone : ce sont des données personnelles, même dans un petit outil d’équipe. Quatre choses à faire :
+
+1. **Testez avec de fausses données.** La CNIL demande des données fictives ou anonymisées pour le développement et les tests, dans un environnement séparé. Donc pas de copie du vrai fichier clients dans le prototype.
+2. **Demandez moins.** Si l’année de naissance suffit, ne demandez pas la date complète. L’exemple est de la CNIL, qui conseille aussi d’éviter les zones de texte libre : les gens y écrivent des choses que vous n’avez pas à garder.
+3. **Fixez une durée.** Les données personnelles ne se gardent pas indéfiniment. Décidez quand elles partent, et qui vérifie.
+4. **Prévenez votre délégué à la protection des données** avant l’ouverture. Il vous dira ce qu’il faut inscrire au registre et comment informer les gens.
+
+Regardez aussi ce que vous donnez à l’IA pendant que vous construisez. L’ANSSI et son homologue allemand le rappellent : selon le contrat, ce que vous tapez peut faire sortir des informations sensibles. Utilisez l’outil validé par votre entreprise, pas votre compte personnel.
+
+## 4. La sécurité
+
+L’OWASP écrit que le code généré par IA contient souvent plus de failles que le code écrit par des humains. Il faut donc le relire, avec des outils et avec des yeux.
+
+Si vous ne savez pas lire le code, ce n’est pas grave, mais il faut quelqu’un qui sait. Voici ce que je lui demanderais :
+
+- **Qui voit quoi ?** Connectez-vous comme un collègue, et essayez d’ouvrir la fiche d’un autre. Les défauts de contrôle d’accès sont en tête du classement OWASP 2025.
+- **Où sont les mots de passe et les clés ?** Jamais dans le code. Et on les change au passage en production, c’est une précaution de la CNIL.
+- **D’où viennent les briques ?** L’IA assemble des morceaux de logiciels faits par d’autres. Il lui arrive même d’en citer qui n’existent pas. Chaque brique doit être vérifiée.
+- **Qui peut mettre en ligne ?** Une personne. L’ANSSI demande de ne pas laisser l’IA enregistrer son code automatiquement, sans contrôle.
+
+Vous pouvez demander à un autre agent de relire le travail du premier, et le NCSC l’envisage aussi. Prenez-en un tout neuf, qui n’a pas écrit le code. Ça trouve des choses. Ça ne remplace pas la personne qui dit oui. (L’IA aide, elle ne signe pas.)
+
+## 5. Les tests
+
+Devant votre ordinateur, vous avez votre scénario. Les autres n’auront jamais le même. Faites donc essayer l’application par des gens qui ne l’ont pas construite, sans leur expliquer où cliquer.
+
+Jouez au moins ceux-là :
+
+- la première visite, quand tout est vide ;
+- une mauvaise saisie, un fichier trop gros, un double clic ;
+- une connexion lente, ou coupée au milieu ;
+- un téléphone ;
+- quelqu’un qui navigue au clavier ou avec un lecteur d’écran ;
+- quelqu’un qui n’a pas le droit d’être là ;
+- l’IA qui répond faux ou qui ne répond pas, si votre application en utilise une.
+
+Notez les résultats. Et rejouez la liste à chaque modification : avec un agent, une petite demande peut toucher un endroit que vous n’aviez pas en tête.
+
+## 6. Ouvrir petit, puis entretenir
+
+N’ouvrez pas à tout le monde le premier jour. Commencez par une équipe, avec une adresse où signaler un problème, et gardez la version d’avant pour pouvoir y revenir.
+
+Après, il faut quelqu’un. Pour chaque application en service, je noterais :
+
+- **qui répond** quand ça casse, et qui le remplace pendant les vacances ;
+- **où sont** le code, les données et la documentation. Pas sur l’ordinateur de celui qui l’a créée ;
+- **quand** on met à jour les briques et on revoit les accès ;
+- **combien** elle coûte, hébergement et tokens compris. J’explique [comment suivre cette facture](/fr/posts/combien-coute-le-code-par-ia/).
+
+Le NCSC prévient aussi que le code produit de cette façon peut devenir confus, et donc difficile à maintenir. Demandez à quelqu’un qui n’a pas suivi le projet de faire une petite modification. S’il n’y arrive pas, l’application n’est pas prête.
+
+## 7. Savoir l’éteindre
+
+C’est la question qu’on oublie facilement, parce qu’on pense au lancement. Il y a deux arrêts à prévoir.
+
+**L’arrêt d’urgence.** Une fuite, une erreur grave : qui coupe, en combien de temps, et comment les équipes travaillent en attendant ? Essayez-le une fois avant d’ouvrir.
+
+**La fin de vie.** Fixez dès le départ une date où l’on se demande si l’application sert encore. Si la réponse est non :
+
+1. Prévenez les utilisateurs, et laissez-leur le temps de récupérer leur travail.
+2. Supprimez les données, ou archivez celles que la loi oblige à garder.
+3. Retirez les accès et désactivez les clés.
+4. Coupez l’hébergement, puis vérifiez que plus rien ne tourne ni ne coûte.
+
+Des applications qui s’empilent, ce sont des accès ouverts et des tokens dépensés sans que personne ne tienne le fil.
+
+## Par où commencer
+
+Prenez un outil interne qui n’est ni sensible ni vital, et faites-lui passer les sept étapes. Vous verrez vite lesquelles bloquent chez vous. C’est là qu’il faut mettre du monde, avant de lancer la deuxième application. Pour l’équipe, je raconte [comment on a monté la nôtre](/fr/posts/monter-une-equipe-ia-grand-groupe/).
+
+Cette liste ne remplace pas l’avis de votre équipe cybersécurité ni de votre délégué à la protection des données. Elle sert à arriver devant eux avec des réponses.
+
+## Les sources
+
+Sur TGV :
+
+- [Alliancy, 17 décembre 2026 : « Chez SNCF, l’IA ouvre la création logicielle aux non-développeurs »](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [La Revue du Digital, 24 novembre 2026 : « SNCF : l’IA va-t-elle bouleverser la manière de disposer des bons logiciels ? »](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+
+Sur la sécurité et les données, consultées le 30 décembre 2026 :
+
+- [ANSSI, avril 2024 : « Recommandations de sécurité pour un système d’IA générative »](https://messervices.cyber.gouv.fr/documents-guides/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf), recommandations 30 à 32
+- [ANSSI et BSI, septembre 2024 : « AI Coding Assistants »](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/ANSSI_BSI_AI_Coding_Assistants.pdf?__blob=publicationFile&v=7), en anglais
+- [NCSC, 18 juin 2026 : l’approche graduée du vibe coding](https://www.ncsc.gov.uk/blogs/the-vibe-coding-spectrum-approach-to-AI-assisted-software-development), en anglais
+- OWASP, en anglais : [la confiance mal placée dans le code généré par IA](https://owasp.org/Top10/2025/X01_2025-Next_Steps/) et [les défauts de contrôle d’accès](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/)
+- CNIL : [encadrer les développements informatiques](https://cnil.fr/fr/securite-encadrer-les-developpements-informatiques), [tester vos applications](https://cnil.fr/fr/tester-vos-applications), [la durée de conservation](https://www.cnil.fr/fr/gerer-la-duree-de-conservation-des-donnees) et [le registre](https://www.cnil.fr/fr/definition/registre-des-activites-de-traitement)
+
+---
+
+# Faire adopter l’IA dans une grande entreprise
+
+URL: https://cormeraie.fr/fr/posts/faire-adopter-ia-grande-entreprise/
+Auteur: Alexandre Cormeraie · 2026-12-31 · Méthode, adoption de l’IA, comité de direction, grand groupe
+
+> Pour faire adopter l’IA dans une grande entreprise, montrez un outil qui marche avant de présenter une stratégie. Ensuite, la direction a trois choses à décider : ce qu’on loue, ce qu’on partage et ce qu’on garde. Voilà comment on fait chez TGV, et ce qu’on n’a pas réussi à faire.
+
+## La réponse courte
+
+1. **Montrez** un outil qui marche, à une équipe qui en a besoin.
+2. **Décidez** ce que vous louez, ce que vous partagez et ce que vous gardez.
+3. **Lancez deux équipes** : une qui fait, une qui regarde.
+4. **Faites pratiquer**, sur un sujet qui touche les gens.
+5. **Suivez l’usage**, pas le nombre de licences.
+
+## Montrer d’abord
+
+L’IA fait peur tant qu’elle reste une présentation. Chez TGV, quand un cas d’usage arrive, on code une première version et on la montre à l’équipe. Damien Wattez, notre directeur IA et Innovation, l’a dit à IT for Business : « Petit à petit, on embarque les personnes en démontrant tout de suite la valeur concrète, et du coup on démystifie le sujet. »
+
+Je l’ai revu avec la Factory, la plateforme où des équipes créent leurs applications internes. Ce qui les rend contentes, ce n’est pas la technologie. C’est d’avoir un résultat en deux heures.
+
+Commencez par un outil que personne n’a jamais eu, parce qu’il coûtait trop cher ou qu’il n’était pas prioritaire. Des équipes n’avaient même pas de calendrier simple pour voir toutes leurs actions de communication. Ce n’est ni sensible ni vital, et ça sert le lendemain.
+
+## Trois décisions pour un comité de direction
+
+On a résumé notre organisation en trois principes. Je les ai présentés au salon FOST le 1er décembre 2026, et Alliancy les a repris :
+
+| Principe | Ce que ça veut dire | La question à se poser |
+| --- | --- | --- |
+| **Louer l’intelligence** (*Rent intelligence*) | On utilise les meilleurs modèles du marché, on ne fabrique pas le nôtre | Peut-on changer de modèle demain ? |
+| **Partager les briques** (*Share capabilities*) | Les agents et les fonctions créés par une équipe servent aux autres | Qui reprend un outil quand il devient utile à plusieurs ? |
+| **Garder son savoir** (*Own your knowledge*) | Les données et les règles métier restent chez nous | Où sont écrites nos règles, et qui les tient à jour ? |
+
+Les modèles changent tout le temps. Vos règles métier, elles, personne ne les a à votre place. C’est là qu’il faut mettre l’effort.
+
+Il reste un choix que l’IA ne fera pas : dire ce qu’on fait, ce qu’on ne fait pas, et pourquoi. Chez nous, les métiers proposent et la direction tranche. Beaucoup d’équipes ont en fait le même besoin.
+
+## Deux équipes, le même budget
+
+Si je devais recommencer, je mettrais autant de budget pour analyser les essais que pour les faire.
+
+Une équipe fonce sur un sujet interne. L’autre regarde : ce qui marche, ce qui coince, ce qu’il faut garder. C’est comme une étude clinique, avec les patients au milieu et les médecins autour.
+
+Quand on construit, on a la tête dans le guidon. Chez nous, c’est mon responsable qui prend ce recul. Sur un gros projet, il faudrait une vraie équipe pour ça. (On ne l’a pas fait.)
+
+C’est la deuxième équipe qui permet ensuite d’écrire vos règles et votre organisation. Copier la nôtre ne marcherait pas : tout dépend de vos habitudes et de votre informatique.
+
+## Former en faisant
+
+Dans notre équipe, quelqu’un qui arrive comprend comment travailler avec nos agents en une à deux semaines. Comprendre, ça ne veut pas dire produire tout de suite quelque chose de très bon. Ça, c’est l’expérience.
+
+Ce qui marche le mieux, c’est de construire un petit outil pour soi. On apprend beaucoup mieux quand le sujet nous touche.
+
+Et on forme souvent à la mauvaise chose. Savoir parler à une IA, tout le monde peut le faire. Ce qui compte, c’est de savoir décrire le résultat. Prenez cette demande :
+
+- **Trop vague :** « Je veux un site pour gérer les fiches de salaire. »
+- **Utile :** « Je veux que ceux qui ont du mal à lire leur fiche de salaire voient en un graphique ce qui la compose, si quelque chose ne colle pas avec leur contrat, et quand tombe leur prime. »
+
+Les gens qui réussissent sont ceux qui connaissent leur métier et le produit qu’ils veulent. Vous les avez déjà chez vous.
+
+## Ce qui bloque
+
+**Tout interdire.** Les gens le feront quand même, dans leur coin. Chez nous, le code généré par l’IA est regroupé à un seul endroit, connu de la direction informatique.
+
+**Tout ouvrir.** Les modèles les plus puissants coûtent cher et permettent de faire de grosses bêtises. Je crois à une sorte de permis : chacun a l’outil qui correspond à ce qu’il sait faire.
+
+**Oublier la facture.** Elle grandit avec l’usage. J’explique comment la lire dans [Combien coûte le code par IA](/fr/posts/combien-coute-le-code-par-ia/).
+
+**Laisser un prototype devenir un vrai outil sans contrôle.** Chez nous, un tech lead vérifie le code avant la mise en production. La liste complète est dans [Du prototype à la production](/fr/posts/vibe-coding-entreprise-prototype-production/).
+
+## Comment savoir si ça prend
+
+Trois signes valent mieux qu’un nombre de licences : des gens reviennent sur l’outil sans qu’on le leur demande, une autre équipe veut le même, et quelqu’un du métier le modifie tout seul.
+
+TGV Studio, notre outil d’images pour la communication, a commencé avec une seule équipe. Il a ensuite été ouvert aux collègues de OUIGO et de TGV INOUI. En décembre 2026, Alliancy comptait environ 400 utilisateurs.
+
+Je ne vous donne pas de gain en euros : la SNCF ne communique pas ce chiffre.
+
+## En parler avec votre direction
+
+J’interviens devant des dirigeants, en français et en anglais, au CEDEP depuis novembre 2023, et à l’INSEAD. [Mes dates et mes sujets sont ici](/fr/posts/conferences-vibe-coding-ia-entreprise/). Pour en parler : [bonjour@cormeraie.fr](mailto:bonjour@cormeraie.fr).
+
+## Les sources
+
+- [Alliancy, 17 décembre 2026 : « Chez SNCF, l’IA ouvre la création logicielle aux non-développeurs »](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), pour les trois principes, les deux heures et TGV Studio
+- [La Revue du Digital, 24 novembre 2026 : « SNCF : l’IA va-t-elle bouleverser la manière de disposer des bons logiciels ? »](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/), pour les économies non communiquées
+- [IT for Business, 18 décembre 2025 : « SNCF Voyageurs : comment TGV a fait de l’IA générative un accélérateur d’innovation »](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- Podcast Connected Mate : [10 octobre 2026](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia), [24 octobre 2026](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management) et [4 juillet 2026](https://podcast.ausha.co/connectedmate/futur-de-l-ia-futur-immediat-soyez-pret-pour-la-rentree)
+
+---
+
+# Vibe coding was only the beginning
+
+URL: https://cormeraie.fr/en/posts/vibe-coding-was-only-the-beginning/
+Author: Alexandre Cormeraie · 2026-08-12 · Craft, vibe coding, organisation, agents
+
+> If you're discussing vibe coding with your product owners, you're not structured — and you're at risk. Vibe coding isn't a technology: it's a way of working, and it's not the right one. Here is what I think the next ecosystem looks like: two profiles, one loop, three agents.
+
+## Vibe coding was never made for the enterprise
+
+First misunderstanding to clear up: vibe coding is not a technology. It's a way of working — and it's not the right one. The models running underneath are powerful, and they improve day by day, week by week, release after release. That's not what I'm disputing.
+
+Vibe coding was the first step: the one that proved to everyone that this works. It did its job. Now comes the structured version, with the right people at the controls.
+
+What comes next, I call vibe creation. Non-technical people, with no knowledge of code whatsoever, will create software directly — without ever seeing a line of code. They'll care about the design. Does it work well? Is it fast enough? But code, they will never see. That's why keeping the word "code" in the term is a misuse: there is no code left in what these people do.
+
+And that is exactly where the risk sits today: we put people who are not vibe coders on vibe coders' tools. Those tools are made for people who know code and move faster because of them. They are tools for people who know how to use them — who know how to prompt, who know how to do all of that. People without that knowledge will take far more time with them, not less. (The word “code” is already one word too many.)
+
+And it's not only a matter of lost time. There is not enough tracking, not enough structure, not enough follow-up. The apps pile up, they burn budget through tokens, and nobody holds the thread. That's what being at risk means.
+
+Which means, in passing, that the CFO will have to change the budgets. Traditionally there's the licence budget and the development budget, and now there's the hosting budget. When you consume AWS or Azure, those costs land on run-side IT budget — and that's where AI spend will land too. So you need to find, among your projects, the ones that let you start moving the lines: shrink the dev budget to grow the IT budget, and make room for AI. (This deserves its own chapter. I'll come back to it.)
+
+Vibe coding was only the beginning. You may well choose vibe creation.
+
+## Tomorrow's ecosystem: a tech lead and a PO
+
+The right people at the controls are the vibe creators. Because all of this is creation: we're going to create, create, create great things. And to be a creator, you don't need to be a designer — nor to be *only* a designer, nor *only* technical. You need to be multi-subject. That's what I call being a digital native.
+
+So tomorrow's ecosystem rests on two profiles. A tech lead and a PO.
+
+The PO is that digital-native profile. They can do design, understand the technical foundation, and evolve their product against the UX being asked for, while respecting the brand. Not a developer in denial: someone whose job is the product, and who now has the means to build it themselves.
+
+The tech lead isn't a developer either. It's a profile who knows the foundation, knows the right things to do, and is there to secure the whole and set the framing. They run several projects at once — that's the whole point: their mission repeats from one project to the next.
+
+Design and development can be handed to AI. That's the important point, and it's what makes the other two possible. Provided there is a technical foundation, with the right tools, the right organisation and the right rules.
+
+## The digital-native method
+
+The method fits in two loops.
+
+The first is the initial loop: the tech lead structures the project and creates the agents. It's the only moment anyone works on the base itself.
+
+Then the second one spins. The PO lands on a platform. They won't even see a line of code being written — they arrive on code that already exists; you never start from zero. They update, change their design, modify whatever they like, within the rules the tech lead has put in place. The agent knows those rules for them. When they say "good for me", it lands with the tech lead, who runs validations, security checks, and ships to production.
+
+And that loop spins, and spins, and spins, as much as you want.
+
+  initial loop
+
+  
+    tech lead structure + agents
+  
+
+  
+
+  the loop that spins
+
+  
+    the PO updates
+  
+  
+  
+    “good for me”
+  
+
+  
+
+  
+    tech lead validates
+  
+  
+  
+    prod
+  
+
+  
+
+  
+  
+    big changes: start back here
+  
+
+If there are big, drastic changes, you go back to the initial loop: the tech lead may need to do heavy updates to their agents and to the project's structure to absorb them. But as long as you stay inside the frame, nobody needs to go backwards.
+
+Only two profiles can do this.
+
+## That designer-developer barely exists
+
+And to meet these needs, you have to bring a solution. For the tech lead, you need the best generative-coding tools — the ones that let them structure and run their mission across many projects at once.
+
+For the product owner, you need far less technical tools. What are a PO's best reflexes? Leaving comments on Figma, and making small tweaks. So let them comment directly on a live front end, make design changes, and have it just go — exactly as if they were on Figma giving feedback to their designer-developer.
+
+Except that designer-developer barely exists. Behind it, there's an AI, structured by the tech lead.
+
+  
+    the PO's annotation
+  
+
+  
+  
+  
+
+  
+    designer agent — the brand
+  
+  
+    tech agent — the features
+  
+  
+    fix agent — the standards
+  
+
+  
+  
+    framed by the tech lead
+  
+
+A designer agent, structured on the brand. A tech agent, structured on building new features while respecting the stack. A fix agent — design, bugs — making sure the code holds to the company's standards. Three agents, which you can subdivide for specific details, but that is the stack that works.
+
+In the end, it's fairly simple. We were expecting something bigger.
+
+## No tool answers this
+
+The hardest part is that today, no tool answers any of this. There is no platform where a tech lead frames things once and a PO then works without ever crossing a line of code. So that tool has to exist.
+
+That's what I'm trying to build with agentation.fr. It's a one-guy company, but that's the vision behind it.
+
+---
+
+# Get ready for the new platform
+
+URL: https://cormeraie.fr/en/posts/get-ready-for-the-new-platform/
+Author: Alexandre Cormeraie · 2026-08-13 · Platforms, platforms, mcp, app intents
+
+> Stop treating Android and iOS as one application. Stop writing code that goes everywhere. What's coming now demands more platform thinking, not less: MCP on one side, which will work with everyone, and Apple on the other, which built its own door. Plus one simple rule for sorting what you keep.
+
+## Stop the code that goes everywhere
+
+Android and iOS are platforms. Not two targets of the same codebase.
+
+Stop treating Android and iOS as one application. Stop writing code that goes on everything — Flutter, React. Think per platform and write in the OS's native language. That's what has to stop.
+
+And if you think AI is about to erase that difference, the opposite is happening.
+
+## With AI, which platform?
+
+The real question to ask today is this one: with AI, what will the platforms be? Yesterday it was Swift on one side and Kotlin on the other. Tomorrow, which will be which?
+
+From what I understand of my analysis, there will be two, and they have nothing in common. There will be the **MCP** platform. And there will be the **App Intents** platform, at Apple.
+
+  MCP
+  Apple
+
+  
+
+  
+    one MCP server your actions
+  
+
+  
+  
+  
+
+  ChatGPT
+  Claude
+  Gemini
+  
+    and whatever comes next
+  
+
+  
+    App Intents in Swift
+  
+
+  
+
+  Siri + Spotlight
+  
+    a single door, Apple's
+  
+
+## The MCP platform
+
+That one is simple. You build an MCP that knows how to do various actions. The goal: every action a customer can take digitally should be doable through an MCP.
+
+And MCP is nobody's camp. MCP is ChatGPT, it's Claude, it's Android, and it's any service builder that comes to sit on top. Everything will work with the MCP. That's why there is an MCP platform to work on, and why it doesn't replace the native work: it adds to it.
+
+Many get stuck on doing transactions through MCP. You all have plenty of things to let your customers do before you ever get to transactions over MCP. So put it out of your mind, and move forward on the other parts of your offer. (Transactions are the wall where everyone stalls.)
+
+## Give AI everything that carries no experience
+
+Here is the rule, and it's the one thing to remember if you only remember one.
+
+Everything non-experiential, everything that delivers no experience: give it to AI. Everything that makes someone live an experience: focus on it.
+
+What this buys you is room. Room on your websites, room in your applications. Everything without value, you set aside. Everything that can make someone feel something, you concentrate on. And the digital experience will become incredible.
+
+  
+    no experience (checking, verifying, searching, comparing)
+  
+  
+  to AI
+
+  
+    a real experience (what people come to you for)
+  
+  
+  to you
+
+  
+    and you get all the room back
+  
+
+## Apple, the real difference
+
+Here, everything changes. And it's a very big difference.
+
+At Apple, it's a more complex technology, and it will force you to code in Swift. It goes through App Intents, through Siri and Spotlight. The principle: you declare in your application "Siri, you can do this. Siri, if someone tells you that, here is what it triggers."
+
+  Siri will be able to open your application straight to the right place. Siri
+  will be able to check an order without opening your application. Siri will be
+  able to exchange a train ticket without opening your application. Those
+  features are the ones you'll have to make available.
+
+This isn't an empty promise: Apple calls them interactive *snippets* — a result displayed and actionable directly in Spotlight or in Siri, without ever bringing your app to the foreground. And since SiriKit was deprecated, App Intents have become the only way in.
+
+There's a level above, more ambitious: Siri knowing the train is late and offering to cancel or exchange the ticket, without you even asking. Know that this one doesn't come from App Intents alone — the system suggests based on what your app has given it, but the user has to be the one looking. For a true unsolicited alert, you have to assemble: notifications, Live Activities, automations. It's doable, it's not free.
+
+One last point, and it's the most important one for your trade-offs. Today, I don't advise using this as an excuse to strip from your application the features Siri can now cover. Because everything runs locally — and not the same way for everyone. The base tier runs on the device, a heavier second tier needs a recent chip and enough memory, and the rest goes to Apple's servers. iPhone 14s, base iPhone 15s and Intel Macs are excluded. So whether the experience will be as fast for everyone, I don't know.
+
+What I do know, though, is that it will answer the needs of the very young and the needs of seniors. That, without any doubt.
+
+## And at Google
+
+At Google, you'll have App Actions Gemini Extensions. And you'll also have real MCPs inside Gemini, including in search. So it's not Apple's model: the open door stays open.
+
+Then there will be a different, specific part once we're on the phone, on the OS. Because the day Gemini is truly integrated into the OS, there will be an OS-specific logic.
+
+And that's where everything meets. People will go back to thinking Swift development platform-first. Same for Kotlin. Because either way, it's the OS that wins tomorrow.
+
+---
+
+# How I manage 100 AI agents
+
+URL: https://cormeraie.fr/en/posts/how-to-manage-ai-agents/
+Author: Alexandre Cormeraie · 2026-12-30 · Method, agents, organisation, management
+
+> In a day I work with 20 to more than 100 AI agents. I only see three or four of them: they run everyone else. It didn't take work away from me, it changed the work. Here is my organisation, what works, and what I haven't solved yet.
+
+## An AI that answers, an AI that acts
+
+I look after AI and innovation at TGV, France's high-speed trains. My everyday job is to test everything. That means a lot of research, then development, because everything is code: an iPhone app, or just an AI connected to your email.
+
+Except we have no developers on the team. We have a tech lead, who puts the structure around the agents. The rest of us focus on the ideas and the problems to solve.
+
+An example. Siri will be able to talk directly to apps, so we need to test what that means for ours. First we go and see the teams to choose the use cases: exchanging a ticket, running a search again. Then the agents read Apple's documentation, go to Reddit to find out what people really run into, build, and test on a phone plugged into a computer. The AI does 80% of the work, and we take the remaining 20% to make it better.
+
+For me it clicked in November 2025. That's when I thought: right, I can really hand tasks over. Maybe not done in the best possible way, but then it's up to us to add structure.
+
+## A chief of staff, then directors
+
+When I start a project, I don't break anything down. I give the whole package to a single agent, which I call the chief of staff. It is allowed to do one thing: launch agents, which will launch agents of their own.
+
+It's like a company. There's the managing director, who gets everything I know. It has its directors, and they have their teams. I talk to the first one, and to its directors if I need to. I can go and look further down, but it's not a good idea: it's like a big boss correcting someone on a team without knowing what they're working on.
+
+  
+    me
+  
+  
+  
+    chief of staff
+  
+  
+  
+  
+  
+    director
+  
+  
+    director
+  
+  
+    director
+  
+  
+  
+    their teams: I never see them
+  
+
+One agent doing everything in one go won't do everything. It's not possible. What I want is a team of agents doing everything in one go. That's where the quality comes from.
+
+## Brand-new agents
+
+PPC, my podcast co-host, asked me whether my agents lie to me, whether they pretend something worked to please me. It happens with a single AI that has been on the same project for three or four days. At some point it has no room left, no brain left. (It's burnt out.)
+
+So my agents change every three or four hours. Their work is kept, but a new one comes in, clean. It has no ego and no history with its neighbour. And when it touches something outside its subject, it writes to the agent next door.
+
+My problem now is the opposite: I get more than I asked for. Because I launch lots of experts, they fill every gap. I discover pages, features, really clever things, sometimes while I'm presenting the project.
+
+## In the evening, we clean up
+
+Every evening I launch agents for quality: the code, security, personal data, the servers. It takes a long time and doesn't need my eye. I give them a finishing time: at 7.30 am, everyone must be done.
+
+In the morning I review, I note everything down, I launch again. While I'm on the train to work, it keeps running.
+
+The goal is no longer to say "we can build". It's to say "we can build with quality". Anyone can do development. The difference is the scenarios. You, at your computer, have your scenario. People will never have the same one. You have to play them all.
+
+And it has to be visible. We don't want to make a black box: everything is documented, and the teams concerned can go and check.
+
+## This is management
+
+The agents gave me an extra job: managing, and above all structuring the management. It's like being permanently on a course to learn how to manage.
+
+When an agent gets it wrong, it's often because I wasn't precise enough. So I have agents that read back my exchanges with the others. If I keep correcting the same thing, the rule is added at the start and I don't have to say it again. On development, we understand each other very well. When an agent answers email on my behalf, not yet: it sometimes asks a question, realises it made a mistake, and asks another one. (Not everything is solved.)
+
+And I keep my hands on one thing: design. It's never exactly how I want it, so I check it myself.
+
+## Where to start
+
+If you're starting out in a large company, find a project where it works well, equip yourself to do it securely, and test. But don't put one person on it: put two teams. One goes flat out. The other watches what the first is doing and analyses it. Spend the same budget on testing as on analysing what is tested. We weren't able to do that, but any big project should start this way.
+
+Getting to grips with our agents takes one to two weeks. The hard part is elsewhere. Knowing how to talk to an AI is worth nothing: anyone can do it. What counts is knowing how to explain the final result.
+
+"I want a site to manage payslips": no. "I want a site that helps the people on my team who struggle to read their payslip, with pie charts, and tells them when their bonus is coming": now we're talking.
+
+For me, that only comes with experience. I've built lots of apps. Some are completely useless, and some are actually pretty cool. Build a site for your parents, for your GoPro, for your contracts. You learn incredibly well when it's personal.
+
+This article is based on what I said in [the Connected Mate podcast of 24 October 2026 (in French)](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management).
+
+---
+
+# At TGV, people who don't code build their own apps
+
+URL: https://cormeraie.fr/en/posts/non-developers-build-apps-with-coding-agents/
+Author: Alexandre Cormeraie · 2026-12-30 · Case study, vibe coding, coding agents, large company
+
+> With the Vibe Creators programme, TGV teams who can't code build their internal apps with AI coding agents. Launched in June 2026, it produced 38 to 40 apps in six months, according to Alliancy. Here is the method, and who does what.
+
+## Creators, not developers
+
+I'm Head of AI & Innovation for TGV Europe, at SNCF, the French rail group. With Damien Wattez, TGV's AI and Innovation director, and our team, we wanted business teams to make the tools they need themselves.
+
+The programme is called Citizen Creators. The people who build their apps in it are the Vibe Creators, and that is the name the press uses.
+
+The word matters. As I said at the FOST trade show in Paris on 1 December 2026, we don't talk about vibe coders, we talk about creators. If you want to build software, you don't need to put yourself in a developer's shoes.
+
+## Who does what
+
+There are two profiles, with agents in between.
+
+| Who | Their role | Share of the work |
+| --- | --- | --- |
+| The creator, often a product owner | Knows the business. Describes the need and steers the app. | 15% |
+| The AI agents | One for design, one for code, one for bugs. | 80% |
+| The tech lead | Knows the company's systems. Checks and ships to production. | 5% |
+
+These shares are the ones Alliancy published in December 2026. In order, it goes like this:
+
+1. The creator defines the need.
+2. The tech lead adapts it to the company's constraints.
+3. The agents build the app on their own.
+4. The creator takes over and asks for changes, with comments left directly in the platform.
+5. The tech lead checks the quality of the code, then ships it to production.
+
+## Why we needed a platform
+
+We quickly understood that generating code with AI wasn't enough. Product owners had to regain control of the apps built for them, without having to master code.
+
+So we built our own software factory, the Factory. At first we used Cursor a lot. Then we started from OpenCode, an open-source coding agent, to make our own tool. Cybersecurity and data protection rules are set from the start. We pick the AI model to suit the need, for example Anthropic's Claude, through secure access. According to Alliancy, SNCF's data stays on its own infrastructure.
+
+It doesn't replace the company's big software. It makes the small everyday tools, suited to each team.
+
+## The results
+
+- **38 to 40 apps** in six months, according to Alliancy (17 December 2026). La Revue du Digital counted 50 on 24 November.
+- **Around 400 people** use the most popular one, TGV Studio, which creates images for communication teams.
+- **Two hours to one week** per app, according to La Revue du Digital.
+- **310 billion tokens** used on the platform since June 2026, according to the same source.
+
+In December 2025 we were at 9 billion tokens, and already had no developers on the team.
+
+## What it changes
+
+What changes isn't only the way software gets built. It's the place of the product owner, who becomes a creator. They improve their app themselves, without waiting for a developer or a designer at every change. (The real subject.)
+
+We learned the hard way. Today we know how to start from a blank page, work on existing code, and maintain projects in production with AI. Cost remains, as Alliancy rightly points out: the more apps there are, the more the token bill matters.
+
+If you want to do the same in a large company, my advice stays the same: find a project where it works well, equip yourself to do it securely, and test.
+
+## Sources
+
+- [Alliancy, 17 December 2026: AI opens software creation to non-developers at SNCF (in French)](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [La Revue du Digital, 24 November 2026: will AI overturn how SNCF gets the right software? (in French)](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+- [IT for Business, 18 December 2025: how TGV made generative AI an innovation accelerator (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- [My LinkedIn post after our talk at ESSEC Business School: from strategy to the Factory (in French)](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Next, I explain [how I manage 100 AI agents](/en/posts/how-to-manage-ai-agents/).
+
+---
+
+# My talks on vibe coding and enterprise AI
+
+URL: https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/
+Author: Alexandre Cormeraie · 2026-12-30 · Talks, talks, vibe coding, AI adoption
+
+> I speak in Paris and elsewhere, in French and English, about vibe coding, AI coding agents and AI adoption in companies. I'm not a consultant: I show what we build at TGV, France's high-speed trains. Here is where, when, and on what.
+
+## Where I have spoken
+
+| Date | Place | Topic |
+| --- | --- | --- |
+| 1 December 2026 | FOST trade show, Paris | Vibe Creators: non-developers building their own apps |
+| 1 December 2026 | GenerationAI, Paris | "The first real Vibe coding Platform inside a corporate?", with Damien Wattez |
+| October 2026 | ESSEC Business School | Building 100% of our software with AI, with Damien Wattez |
+| 30 September 2026 | Comet Explore | Panel on scaling up: the real challenge of vibe coding in companies |
+| 21 September 2026 | GO Summit, Shanghai | AI keynote |
+| 25 June 2026 | Cursor Meetup Paris, with Claude | Evening hosted by SNCF Voyageurs, where I was one of the hosts |
+| December 2025 | FOST trade show, IT for Business stage | How TGV made generative AI an accelerator, with Damien Wattez |
+| Since November 2023 | CEDEP, Fontainebleau | AI training and workshops for L'Oréal, Renault, Safran, Nexus and Danske Bank |
+
+I have also given keynotes at INSEAD, CFAO and Nexus Automotive.
+
+[Alexandre Cormeraie speaking in front of the slide “How SNCF Uses AI to Boost Innovation with Coding Agents”]
+
+[Alexandre Cormeraie at the lectern of the GO Summit in Shanghai, 21 September 2026]
+
+[Alexandre Cormeraie answering on the Comet Explore panel about vibe coding in companies]
+
+## What I tell an executive committee
+
+**Make, buy or partner.** When every team can create its own tools from a shared platform, you no longer choose software the same way.
+
+**Vibe coding isn't enough.** Generating code is easy. Taking it to production in a large company is an organisation: a creator, agents, and a tech lead who signs off. The details are in [At TGV, people who don't code build their own apps](/en/posts/non-developers-build-apps-with-coding-agents/).
+
+**Managing agents.** I work with 20 to more than 100 agents in a day. It has become a manager's job, and I explain [how I go about it](/en/posts/how-to-manage-ai-agents/).
+
+**Getting AI adopted.** What to rent, what to share, what to keep, and why you should show before you explain. It is all in [Getting AI adopted in a large company](/en/posts/ai-adoption-in-a-large-company/).
+
+## Invite me
+
+Write to me at [bonjour@cormeraie.fr](mailto:bonjour@cormeraie.fr) or on [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/). Other formats are on [Connected Mate's keynotes page](https://connectedmate.com/en/keynotes/).
+
+## Sources
+
+- [Alliancy: Vibe Creators at the FOST trade show on 1 December 2026 (in French)](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [GenerationAI Paris programme, 1 and 2 December 2026](https://paris.generationaiconf.com/program)
+- [My post after the ESSEC talk (in French)](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+- [Cursor Meetup Paris, 25 June 2026](https://luma.com/cursor-rc37)
+- [IT for Business: the FOST interview, December 2025 (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+---
+
+# How we built an AI team at TGV, without developers
+
+URL: https://cormeraie.fr/en/posts/build-an-ai-team-in-a-large-company/
+Author: Alexandre Cormeraie · 2026-12-30 · Method, AI team, organisation, large company
+
+> To build an applied AI team in a large company, take people who know the product, add a tech lead, and build things yourselves. At TGV, France's high-speed trains, we have no developers on the team. As soon as a use case comes up, we code a prototype and show it.
+
+## The method in five points
+
+I'm Head of AI & Innovation for TGV Europe, at SNCF, the French rail group. I work in the AI and Innovation department led by Damien Wattez. Here is how we work:
+
+1. **All-rounders** who can describe the product they want.
+2. **A tech lead**, for expertise and structure.
+3. **Product owners who test** new technology themselves.
+4. **A prototype straight away**, shown to the teams.
+5. **Leadership that chooses** what gets built, with cybersecurity and IT in the loop.
+
+Here is how that differs from a traditional set-up:
+
+| | Often | Our team |
+| --- | --- | --- |
+| Who tests something new | Developers | Product owners |
+| A use case comes up | A full development cycle | A prototype right away, then a demo |
+| External contracts | Many | Two in two and a half years |
+
+This table sums up what we told the French magazine IT for Business in December 2025.
+
+## Who to put on the team
+
+On our podcast, my co-host PPC asked me what a company should look for to find someone able to run this kind of project. My answer: an all-rounder. Someone who hasn't only been a developer, only a designer or only a project manager. Someone open, who thinks everything is doable. Knowing too much locks you in: you end up wearing blinkers.
+
+We had no developers, and we had to move forward. We also noticed that when there were developers on a team, the best results didn't come from them. They came from the people who thought more about the final product.
+
+Some people think AI will help them get to the result. Others think AI will produce the result. I'm in the second group. When all you think is "it will help me", you see things smaller. (I'm not a developer.)
+
+You still need real expertise next to you. I go and see our tech lead, who guides me. AI is getting very good. It isn't incredible yet.
+
+## Product owners test first
+
+We don't wait for developers to try new technology. Product owners do it: people who have understood TGV's innovation strategy, and who know where the products need to go. A new development kit comes out? They plug it straight in.
+
+That's how we were able to adopt MCP, the protocol that connects an AI to tools, without delay. A traditional structure would have started a whole new development cycle.
+
+## Show before you explain
+
+"Zero slides", IT for Business wrote about us. When a use case emerges, we code an MVP, a minimal first version, and we demo it to the teams. Damien explains it like this: "The paradigm shifts are such that you really have to lead with the example."
+
+As early as December 2023, for instance, we connected OpenAI's AI to the booking systems, to test buying a ticket by voice.
+
+For an internal app, I ask the teams to send me voice notes and all their documents. I make the first version, then they change it themselves. And I don't aim for perfection: I ask my agents for an 8 out of 10. If they go for a 10, they add lots of extras. An 8 out of 10 is much easier to take to a 10 afterwards.
+
+Little by little we bring people on board, because they see the concrete value straight away.
+
+## Almost no agencies
+
+AI and innovation departments are often very expensive, with a lot of external contractors. We went the other way: in December 2025, two and a half years in, we had only given two assignments to agencies. Everything else was built in-house, with AI.
+
+That doesn't make it free. To build the Factory, our software factory, and its apps, we used more than 240 billion tokens in three months.
+
+What we gain is understanding. We do our research and development on things that are useful. We start with internal tools that are neither sensitive nor vital, the ones teams never got because they cost too much or weren't a priority. Some teams kept their to-do list in Excel, in emails or in a Teams group.
+
+## Get the company on your side
+
+You need an organisation around you that accepts the project. For us, it comes down to three things:
+
+- **A choice.** Business teams suggest apps, and leadership says what we do, what we don't, and why. Many teams have the same needs: when a tool can help others, my team takes it over and rebuilds it for several departments.
+- **One place.** AI-generated code is kept together in a sandbox. For the IT department it's research too: they see what is going on.
+- **Nothing hidden.** The cybersecurity, data protection and DevOps teams and the IT architects have their own web address to follow what we do. And we try to make it pleasant for them.
+
+I explain how the work is split between the creator, the agents and the tech lead in [At TGV, people who don't code build their own apps](/en/posts/non-developers-build-apps-with-coding-agents/).
+
+## What I would do differently
+
+I built the Factory on my own, all through summer 2026. It's fast, and meetings don't slow you down. But you have your head down. I should probably have brought in teams earlier, to think the subject through. It would have taken longer, and we wouldn't have released it straight away.
+
+We are also missing someone whose daily job would be to make sure our agent organisations work well. In a small structure you have to choose: move your projects forward, or spend months structuring your tools. We do both at once.
+
+If you're starting from zero, launch one team on an internal subject now, and another that analyses what it does. I explain why, and how I organise my days, in [How I manage 100 AI agents](/en/posts/how-to-manage-ai-agents/).
+
+I'm not saying it's the best way to do it. It's my experience, and for me the biggest mistake would be not to share it.
+
+## Sources
+
+- [Connected Mate podcast, 10 October 2026: 240 billion tokens to build a real AI factory (in French)](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia)
+- [Connected Mate podcast, 24 October 2026: AI agents, fewer tasks, more management? (in French)](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management)
+- [IT for Business, 18 December 2025: how TGV made generative AI an innovation accelerator (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+---
+
+# What AI coding really costs
+
+URL: https://cormeraie.fr/en/posts/what-ai-coding-really-costs/
+Author: Alexandre Cormeraie · 2026-12-30 · Budget, tokens, budget, coding agents
+
+> In December 2025, we were talking about 9 billion tokens at TGV, France's high-speed trains. A year later, we count in hundreds of billions. What I take from it: the number of tokens is impressive, but it doesn't give you the price. What counts is which tokens, on which model, and for what result.
+
+## One token, three prices
+
+A token is a small piece of text. AI reads tokens and writes tokens. In a company, you pay by the token, and there are three prices to know:
+
+- **Input**: everything the AI reads. Your request, the rules, the code, the documentation.
+- **Output**: everything it writes. This is the most expensive, five times the input price at Anthropic.
+- **Cache**: what it has just read and is reading again. This is the cheapest, 10 to 40 times less than input depending on the model, again at Anthropic.
+
+OpenAI and Google show the same three lines, with their own prices.
+
+The cache matters so much because an agent never stops rereading. At every step it goes back over the conversation, the rules and the files it has already opened.
+
+## Same work, three bills
+
+Take a small made-up example. An agent fixes a bug in 20 steps. At each step, it reads 50,000 tokens again and writes 1,000. That makes 1,020,000 tokens in total. Here is the bill at Anthropic's public prices on 30 December 2026:
+
+| Same number of tokens | Reading | Writing | Total |
+| --- | --- | --- | --- |
+| Claude Opus 5.6, no cache | $4.00 | $0.40 | **$4.40** |
+| Claude Opus 5.6, with cache | $0.44 | $0.40 | **$0.84** |
+| Claude Haiku 5.5, with cache | $0.016 | $0.010 | **$0.03** |
+
+The second line in detail: 50,000 tokens written to the cache at $5 per million, then 950,000 read back at $0.20 per million, and 20,000 written at $20 per million.
+
+It's simplified. In real life the conversation grows at every step, and a small model can fail where a big one succeeds. But the same number of tokens can cost five times less, or a hundred times less. So a token total, on its own, doesn't tell you what was paid.
+
+## From 9 billion to hundreds of billions
+
+Several figures about us are going around. They don't measure the same thing, and they don't add up together.
+
+| Source | What is counted | Tokens |
+| --- | --- | --- |
+| IT for Business, 18 December 2025 | Our team, using the Cursor tool | 9 billion |
+| Connected Mate podcast, 10 October 2026 | Me, over three months, to build the Factory | 240 billion |
+| La Revue du Digital, 24 November 2026 | The platform, since June 2026 | 310 billion |
+| Alliancy, 17 December 2026 | The TGV team, for the whole of 2024, then 2025 | 7.8 billion, then 17 billion |
+| Alliancy, 17 December 2026 | The TGV team, since the launch of Vibe Creators | Between 240 and 325 billion |
+
+You won't find what SNCF, my employer, pays in this article. And these totals can't be used to work it out: the share of cached tokens, the models used and the contracts are all missing. (No amount here.)
+
+Even my own figure of 240 billion isn't very precise, as I said on the podcast: not everything is tracked.
+
+## Where the tokens go
+
+The [Factory](/en/posts/non-developers-build-apps-with-coding-agents/) is the platform where TGV teams change their own apps themselves. To get there, we had to prepare the servers, move the existing apps onto them, then create everything that connects them: sign-in, AI services, support, usage analytics. And only then the Factory itself.
+
+And I don't ask a single AI to "build me an app". One writes the specifications, another looks at cybersecurity, another reads the IT department's rules, another builds the interface. Each one reads before it writes. There were 45 to 60 agents a day at that time, and they ran at night too.
+
+Some of it was wasted, no doubt about it. PPC, my podcast co-host, asked me how much was useful work, trials or mistakes. I couldn't answer: to have those statistics, I should have planned for them from the start.
+
+## What brings the bill down
+
+**Choose who gets which model.** Not everyone needs the most powerful one. We will have to decide which model we give to whom, for cost and for security.
+
+**Give the right documentation, and only that.** An agent working on one app has no business reading the documentation of the others. It searches less and stays focused.
+
+**Launch two agents on the same task.** You compare the results, and you see which one costs less in your company, with your rules.
+
+**Make agents say less.** We have a "caveman" mode: we take out the articles and the adjectives. If two agents talk to each other like that about something complicated, the risk of a misunderstanding gets too high. (Handle with care.)
+
+**Don't save on checking.** When you think it's done, it's still worth launching one more agent to check.
+
+## A subscription is not a budget
+
+Many people get their idea of the price from their personal subscription. For me, a subscription is not the real price. It's great for learning. But in a company you pay by the token, the contracts are different, and it can climb very fast.
+
+It also changes the budget line. Before, there were licences and development. AI lands with hosting, in what IT spends to keep things running. I wrote about it in [Vibe coding was only the beginning](/en/posts/vibe-coding-was-only-the-beginning/): the CFO will have to move the lines, with less development budget and more IT budget.
+
+## Where to start
+
+1. Track tokens from day one, by app and by model, keeping input, output and cache separate.
+2. Look at the cost of a finished task, failed attempts included. The token total isn't enough.
+3. Close what nobody uses. Apps that pile up are tokens spent with nobody holding the thread.
+4. Share your mistakes. We surely used too many tokens at times. If we talk about it, the next people can avoid it.
+
+## Sources
+
+- [Connected Mate podcast, 10 October 2026: 240 billion tokens to build a real AI factory (in French)](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia)
+- [Connected Mate podcast, 4 July 2026: the immediate future of AI (in French)](https://podcast.ausha.co/connectedmate/futur-de-l-ia-futur-immediat-soyez-pret-pour-la-rentree), on subscriptions and choosing models
+- [IT for Business, 18 December 2025: how TGV made generative AI an innovation accelerator (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- [La Revue du Digital, 24 November 2026: will AI overturn how SNCF gets the right software? (in French)](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+- [Alliancy, 17 December 2026: AI opens software creation to non-developers at SNCF (in French)](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- Official prices, checked on 30 December 2026: [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [Google](https://aistudio.google.com/docs/pricing)
+
+Next, I explain [how I manage 100 AI agents](/en/posts/how-to-manage-ai-agents/).
+
+---
+
+# An MCP server in a large company: where to start
+
+URL: https://cormeraie.fr/en/posts/mcp-server-in-a-large-company/
+Author: Alexandre Cormeraie · 2026-12-30 · Case study, mcp, large company, open data
+
+> An MCP server is a socket between your services and AI: ChatGPT, Claude or another assistant plugs in to look up your data or carry out an action. At TGV we started with the least risky part, open data. Here is how, and what I take from it if you are wondering whether to build one.
+
+## An MCP server, in plain words
+
+On its own, an AI doesn't know your timetables, your stock or your files. To answer correctly, it has to go and get them from you.
+
+MCP stands for Model Context Protocol. It is an open standard, proposed by Anthropic in November 2024, then adopted by OpenAI and Google. Its documentation compares it to USB-C: one shape of socket, to connect different AIs to different services.
+
+The MCP server is the socket on your side. It tells the AI what it is allowed to do:
+
+- **look up** information, such as a document or a calendar;
+- **act**, such as searching for a flight or sending a message.
+
+The AI picks the tool that fits the request, your server runs it and sends back the answer. What you haven't put in the server, the AI can't find there.
+
+## How it arrived at SNCF
+
+I'm Head of AI & Innovation for TGV Europe, at SNCF, the French rail group. As far as I know, our team's server is the group's first MCP server. It is connected to SNCF Open Data, the data SNCF already makes available to the public.
+
+Christophe Huchon, a project manager in our innovation department, presented the project at a data trade show in Nantes in September 2025. The French IT magazine LeMagIT described the steps:
+
+1. **A prototype in seven weeks**, with students from the engineering school CentraleSupélec, on TGV data only.
+2. **Three months of consolidation in-house**, with three people: two on the functional side and one technician. That is when voice requests came in.
+3. **Widening it afterwards**: all high-speed trains, then the other trains, then real-time prices.
+
+The choice that matters is what we left out. The server wasn't connected to the sales systems, considered far more sensitive. If you asked for a price, you got a range, not the exact fare.
+
+## Then SNCF Connect in ChatGPT
+
+In April 2026, SNCF Connect & Tech, the company behind SNCF's booking app, launched its app in ChatGPT. It also relies on an MCP server. It is their app, and my team supported them.
+
+You describe your trip in your own words, and compare trains and fares in the conversation. At launch it covered one passenger and one-way trips, and the purchase was completed on SNCF Connect.
+
+Both projects started without taking payment inside the AI. I wrote it back in August: you have plenty of things to let your customers do before you ever get to transactions. Move forward on the rest. (Transactions are the wall where everyone stalls.)
+
+## Should you build one?
+
+Four questions before you start:
+
+| The question | What it changes |
+| --- | --- |
+| Are your customers or teams already asking an AI these questions? | If not, you are building a socket nobody plugs into. |
+| Do you have data that is already public and clean? | That is the best place to start. If the data is wrong, the answer will be too. |
+| Should the AI look things up, or act? | Start with looking up. An action needs permissions, the user's consent and checks. |
+| Who looks after it once the prototype is done? | Someone has to own security, the quality of the answers and what comes next. |
+
+On security, the official documentation is clear: the protocol can't enforce the rules by itself. User consent, access rights and data protection remain the job of whoever builds it.
+
+If your answers hold up, take a small scope, with no sensitive data, and test it with real questions.
+
+## Sources
+
+- [LeMagIT, 15 January 2026: SNCF, open data and MCP (in French)](https://www.lemagit.fr/etude/Open-Data-et-IA-la-SNCF-prend-son-billet-pour-MCP)
+- [IT for Business, 18 December 2025: how TGV made generative AI an innovation accelerator, including our adoption of MCP (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- [TourMaG, 24 April 2026: SNCF Connect & Tech launches an app on ChatGPT (in French)](https://www.tourmag.com/SNCF-Connect-Tech-lance-une-application-sur-ChatGPT_a131511.html)
+- [Le Monde Informatique, 12 May 2026: an SNCF train search app in ChatGPT (in French)](https://www.lemondeinformatique.fr/donnees-ia/2026-05-12-une-application-sncf-de-recherche-de-billets-de-train-dans-chatgpt)
+- Official MCP documentation: [introduction](https://modelcontextprotocol.io/docs/getting-started/intro), [what a server does](https://modelcontextprotocol.io/docs/learn/server-concepts), [security](https://modelcontextprotocol.io/specification/latest)
+
+Next, I explain why MCP is [a new platform to get ready for](/en/posts/get-ready-for-the-new-platform/).
+
+---
+
+# Design engineer: when the same person designs and ships
+
+URL: https://cormeraie.fr/en/posts/design-engineer-designing-and-shipping-with-ai/
+Author: Alexandre Cormeraie · 2026-12-30 · Craft, design engineer, design, coding agents
+
+> A design engineer is someone who designs an interface and ships it, for real, in code. You used to need both skills. With coding agents, I can design and publish without being a developer. It takes away a lot of back-and-forth. It doesn't take away the need for a second person.
+
+## What a design engineer is
+
+A simple definition comes from [Vercel](https://vercel.com/blog/design-engineering-at-vercel), which has a whole team of them. Its design engineers "blend aesthetic sensibility with technical skills", so they can understand a problem, then design, build and ship the solution autonomously.
+
+The easiest way to see it is to look at what each person hands over at the end:
+
+| Who | What they hand over |
+| --- | --- |
+| The designer | A mockup that someone else will build |
+| The developer | Code, often based on someone else's mockup |
+| The design engineer | The working screen, designed and built by the same person |
+
+## I came in through the other door
+
+Vercel's team can write production code. I'm not a developer. In [the Connected Mate podcast of 15 March 2026](https://podcast.ausha.co/connectedmate/vibe-coding-creer-sans-savoir-coder), I'm introduced the way I see myself: as a creator.
+
+Design, on the other hand, I love. I sometimes pay for an app just because I think it's beautiful and I want to see its animations. I have loads of screenshots. My feed on X is nothing but open-source projects and designers.
+
+With Connected Mate, I design and publish iPhone and Mac apps on my own, with AI. [Dys Keyboard](https://apps.apple.com/app/id6765560844), for example, is a keyboard made for dyslexia: each family of letters has its own colour, and the keys are wider. Design isn't a layer added at the end there. It is the product.
+
+I'm not a one-off. In [a survey by Designer Fund and Foundation Capital](https://designerfund.com/blog/ai-in-design-2026) of more than 900 designers, published in 2026, half said they had already shipped AI-generated code to production.
+
+## What changes when you design and ship
+
+**You correct the real app.** When a mockup goes from hand to hand, everything has to be explained. Here, I look at the running screen and say what's wrong. That's the idea behind [Annotate Kit](https://connected-mate.github.io/annotate-kit/), a Connected Mate tool: you point at the element, you say what to change, and the agent gets the request along with the right place in the code.
+
+**The work moves to the end.** I give my agents everything, and I know they'll do 80% of the job. But when it comes to design, it's never exactly how I want it. Small animations, very precise things: I check those myself.
+
+**You have to know what you want.** The agent builds what you describe. It's up to me to know that this button goes here, because it leads to the next step. For me, that only comes with experience, including the useless apps I've made.
+
+  
+    I say what I want
+  
+  
+  
+    the agents build
+  
+  
+  
+    I look at the real screen
+  
+  
+  
+    I correct
+  
+  
+  
+    a tech lead checks
+  
+  
+  
+    live
+  
+
+This is the company version, with a tech lead before anything goes live. More on that below.
+
+## The beautiful screen trap
+
+I can spend hours making a really beautiful front end, the part people see. But behind it, servers and data are not my trade. If I don't put as much work into that side, I'll have a really beautiful screen, but what will it look like behind?
+
+The worst part is that it will pass. People look at the screen, not at the lines of code. If it looks good, they think it's clean.
+
+So the more time I spend on design, the more I need an organisation that takes care of what I don't know: security, servers, testing. I have agents for that, and I explain elsewhere [how I manage them](/en/posts/how-to-manage-ai-agents/). When you think "that's it, it worked", it's still worth launching one more agent to check. It might cost me one or two euros. (One or two euros.)
+
+## When you still need two people
+
+**When the app touches a company's systems.** At TGV, France's high-speed trains, where I work, we have no developers on the team, but we do have a tech lead. That person checks the code before anything reaches production.
+
+**When nobody can explain the code.** In [Smashing Magazine](https://www.smashingmagazine.com/2026/04/production-ready-becomes-design-deliverable-ux/), Carrie Webster gives designers a simple rule: "Never submit code you don't understand." If you're not a developer, that means working with someone who does understand it.
+
+**When the flaw doesn't show.** Her example is a beautiful toggle switch that can't be used with a keyboard or a screen reader. On a screenshot, everything looks fine.
+
+**When you're too close to it.** I built the Factory, our software factory, on my own over the whole summer of 2026. It's fast, but I probably should have brought in other teams earlier, to think the subject through better.
+
+Even at Vercel, design engineers work with designers: one starts the design, and they finish it together, in Figma or in code. What disappears is the moment you hand over the file. Not the colleague.
+
+## If you're a designer, or a developer
+
+1. Start with a small personal project. For your parents, for your GoPro. You learn incredibly well when it matters to you.
+2. Correct the running app, not a picture of it.
+3. Keep your hours for the details the agent misses.
+4. Before you publish, have someone check what you can't judge yourself.
+
+It's also how we work at Connected Mate, where I handle both design and development: [here is how a project runs](https://connectedmate.com/en/ai-development-agency/).
+
+Anyone can create an app now. Good software still comes from someone who goes into the detail, knows what they need and loves design.
+
+## Sources
+
+- [Connected Mate podcast, 15 March 2026: vibe coding, creating without knowing how to code (in French)](https://podcast.ausha.co/connectedmate/vibe-coding-creer-sans-savoir-coder)
+- [Connected Mate podcast, 10 October 2026: 240 billion tokens to build a real AI factory (in French)](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia), on the beautiful screen and what's behind it
+- [Connected Mate podcast, 24 October 2026: AI agents, fewer tasks, more management? (in French)](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management), on the design I check myself
+- [Vercel, 29 March 2024: Design Engineering at Vercel](https://vercel.com/blog/design-engineering-at-vercel)
+- [Designer Fund, 2026: AI in Design 2026](https://designerfund.com/blog/ai-in-design-2026)
+- [Smashing Magazine, 22 April 2026: Carrie Webster's article](https://www.smashingmagazine.com/2026/04/production-ready-becomes-design-deliverable-ux/)
+
+---
+
+# An iPhone app whose AI stays on the phone
+
+URL: https://cormeraie.fr/en/posts/iphone-app-on-device-ai/
+Author: Alexandre Cormeraie · 2026-12-30 · Product, on-device AI, iPhone, Apple Foundation Models
+
+> Yes, you can build an iPhone app whose AI runs without the cloud. PPC, my Connected Mate co-founder, and I did it with NoteTaker AI: it records a conversation, transcribes it and sums it up on the phone. Here is what that allows, what it doesn't, what it costs, and when I'd look at the cloud instead.
+
+## The AI is already in the phone
+
+Usually, when an app writes a summary with AI, it sends your text to a server. The server does the work and sends the answer back.
+
+On-device AI does that work on the phone itself. On compatible iPhones, Apple already installs a language model, the one behind Apple Intelligence. Since iOS 26, an app can use it through a developer tool called Foundation Models.
+
+PPC and I started from a simple question: why send our voices and our meetings to the cloud, when the AI is already in the phone? That became [NoteTaker AI](https://connectedmate.com/en/apps/notetaker-ai/). It relies on two Apple tools:
+
+1. **Apple Speech** turns speech into text.
+2. **Apple Foundation Models** corrects that text, sums it up, and pulls out the key points and the next steps.
+
+You can also ask a question about a recording, such as "what decisions were made?". There too, the answer is worked out on the iPhone.
+
+## What it allows
+
+- **Handling private things.** A meeting, an interview, a personal note: the content doesn't have to go to an AI provider.
+- **Working with no network**, once the models are downloaded.
+- **Doing without an account or a key.** People open the app and use it.
+- **Doing precise jobs on a text.** Apple lists summarising, editing, sorting, or finding the people and places mentioned. Since iOS 27, the model understands images too.
+
+## What it doesn't allow
+
+**Reading everything at once.** The iPhone's model has a short working memory: between 4,000 and 8,000 tokens, depending on the device and the system version. A token is a small piece of a word. At 4,096 tokens, you get roughly 12,000 to 16,000 characters, and the instructions, the text and the answer all have to fit in there.
+
+A long meeting doesn't fit. So we cut the transcript into small pieces, analyse each piece, then rebuild the overall picture. A good part of the work is there, in everything you put around the model.
+
+**Reasoning well.** Apple advises against using its on-device model for maths, code and logic. Finding what was said in a meeting is its kind of job. Checking a budget isn't.
+
+**Running on every iPhone.** You need an iPhone 15 Pro, an iPhone 16 or something newer, with Apple Intelligence turned on. A standard iPhone 15 won't do, even fully updated.
+
+**Speaking every language.** Apple Intelligence supports 16, including English and French. And speech and summaries don't have the same limits. NoteTaker AI transcribes Arabic, Russian and Polish, for example, and none of them is on the Apple Intelligence list. Getting the text in a language doesn't guarantee a good summary in that language. (Test it in your language.)
+
+## What it costs
+
+In tokens, nothing. Apple sets no usage limit on its on-device model, and there is no bill for each summary. That is why NoteTaker AI can be free: there is no AI server to pay for behind it.
+
+To compare, take a made-up example. A meeting comes to 15,000 tokens of text, and its summary to 1,000. Here is what a single pass through the cloud would cost, at Anthropic's public prices on 30 December 2026:
+
+| Model | One meeting | 10,000 meetings |
+| --- | --- | --- |
+| The iPhone's own model | $0 | $0 |
+| Claude Haiku 5.5 | $0.002 | $20 |
+| Claude Opus 5.6 | $0.08 | $800 |
+
+The detail for Opus: 15,000 tokens read at $4 per million, which is $0.06, and 1,000 written at $20 per million, which is $0.02.
+
+So with a small model, the cloud isn't expensive. If the price of tokens is your only reason to go on-device, do the maths again. With the cloud, you also have to count the server, security and data protection. And if the app is free, the bill grows with the number of users.
+
+On-device has costs of its own:
+
+- **More development**, to cut up, put back together and check.
+- **Tests to run again.** Apple changes the model with some updates. There have already been three versions since iOS 26, and Apple asks developers to test their prompts again each time.
+- **Room on the phone.** Apple Intelligence can take up to 8 GB, or 14 GB on the most powerful models. That is shared by all the apps.
+
+## On-device or cloud: how to choose
+
+| What you need | Where to start |
+| --- | --- |
+| Sum up, correct or sort a private text | The on-device model |
+| Work on a plane or with no network | The on-device model |
+| Read very long documents in one go | A cloud model |
+| Do complicated reasoning, or code | A cloud model |
+| Reach older iPhones, Android or the web | A cloud model |
+
+There is a middle way too. Since iOS 27, an app can call a larger Apple model, on Apple's Private Cloud Compute servers. Its memory goes up to 32,000 tokens. Apple doesn't charge for the calls, but keeps access for developers in its small business programme, with fewer than 2 million first-time downloads. It needs a network, and each user has a daily limit.
+
+And both can live in the same app: on-device for everyday jobs, the cloud for the hard ones. In that case, tell people clearly what leaves the phone, where it goes, and when.
+
+## Where to start
+
+1. Write down one job, in one sentence. "Sum up a meeting" is enough.
+2. Test it with real texts, in your language, on the least powerful iPhone you want to support.
+3. Try a very long text straight away. That is where the limit shows.
+4. Plan the screen for people who don't have the right iPhone, or haven't turned Apple Intelligence on.
+5. Move to the cloud if the result isn't good enough, and only for that job.
+
+On-device AI also works beyond the iPhone, and with models other than Apple's. [Better Dictate](https://connectedmate.com/en/apps/better-dictate/), our dictation app for the Mac, runs Whisper right on the computer.
+
+If you have a project like this, it is the work we do at Connected Mate, [our AI development agency](https://connectedmate.com/en/ai-development-agency/).
+
+## Sources
+
+- [NoteTaker AI on the App Store](https://apps.apple.com/us/app/id6760299554): features, languages, iOS 26 and Apple Intelligence required
+- [Connected Mate podcast, 30 May 2026: private AI is already in your iPhone (in French)](https://podcast.ausha.co/connectedmate/l-ia-privee-est-deja-dans-votre-iphone-et-vous-ne-l-utilisiez-pas), where PPC and I explain how we built the app
+- Apple's developer documentation: [what the on-device model can do](https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models), [the models and their size](https://developer.apple.com/documentation/foundationmodels/detecting-available-apple-foundation-models), [the 4,096-token limit](https://developer.apple.com/documentation/technotes/tn3193-managing-the-on-device-foundation-model-s-context-window), [the model versions](https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel), [on-device or server](https://developer.apple.com/documentation/foundationmodels/adding-server-side-intelligence-with-private-cloud-compute), [transcription](https://developer.apple.com/videos/play/wwdc2025/277/)
+- [Apple: who can use Private Cloud Compute](https://developer.apple.com/private-cloud-compute/)
+- [Apple Support: devices, languages and storage for Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Anthropic's official prices](https://platform.claude.com/docs/en/about-claude/pricing), checked on 30 December 2026
+
+To understand the bill once you go through the cloud, I broke down [what AI coding really costs](/en/posts/what-ai-coding-really-costs/).
+
+---
+
+# Vibe coding to production: a checklist for companies
+
+URL: https://cormeraie.fr/en/posts/vibe-coding-to-production-in-a-company/
+Author: Alexandre Cormeraie · 2026-12-30 · Method, vibe coding, security, production
+
+> To take a vibe-coded app to production, you need someone accountable on the business side, someone accountable on the technical side, a code review, no more personal data than necessary, tests run by people other than you, someone to maintain it, and a way to switch it off. If one is missing, keep it as a prototype.
+
+## The checklist on one page
+
+A prototype is there to show an idea. You open it, give the demo and close it again. The day colleagues use it to do their job, with real data, things are different: someone is relying on it.
+
+Before you open it up, I suggest filling in this table. A line without a name is a line that isn't ready.
+
+| The question | Who answers | What you need in hand |
+| --- | --- | --- |
+| 1. What is it for, and who is accountable? | The business team | One sentence, two names |
+| 2. What happens if it gets something wrong? | The business team and the tech lead | A level of risk |
+| 3. What personal data does it use? | The business team and the data protection officer | A list of the data and how long you keep it |
+| 4. Is it secure? | The tech lead and cybersecurity | A review of the code and of who has access |
+| 5. Does it work for other people? | Real users | Scenarios played out, failures included |
+| 6. Who looks after it in six months? | The business team and the tech lead | A name, a backup, a budget |
+| 7. How do you switch it off? | The tech lead | A procedure you have already tried |
+
+## What TGV does, and what I suggest
+
+I'm Head of AI & Innovation for TGV Europe, at SNCF, the French rail group. Here is what the press has published about how we work:
+
+- **A tech lead** checks the quality of the code and stays responsible for the release to production (Alliancy).
+- **The cybersecurity and data protection teams** worked with us upstream, from the design of the programme (Alliancy).
+- **Guides** remind the AI of the cybersecurity and GDPR constraints while it codes (La Revue du Digital).
+
+The full story is in [At TGV, people who don't code build their own apps](/en/posts/non-developers-build-apps-with-coding-agents/).
+
+Everything else in this article is general advice, based on public sources. It is not SNCF's internal procedure.
+
+## 1. One sentence and two names
+
+Write one sentence saying what the app is for, and for whom. If the sentence won't come, it's too early.
+
+Then put down two names. On the business side, the person who says what the app should do. On the technical side, the person who has the right to say no to a release. The AI can't be either of them. An agent can write and check. It can't be accountable.
+
+## 2. Sort by risk
+
+Not every app deserves the same checks. That is the position of the NCSC, the UK's cybersecurity agency: the higher the stakes, the more closely you watch what the AI produces.
+
+| Your app | What I would do |
+| --- | --- |
+| A demo with made-up data | Let the AI run with it. Don't connect it to anything else. |
+| A small internal tool with no sensitive data | Follow the seven steps, short version. |
+| Personal data, or access to company systems | Follow the seven steps in full, with cybersecurity involved from the start. |
+| Passwords, access rights, sensitive data, people's safety | Give that part to specialists. Vibe coding alone isn't enough. |
+
+On that last line, ANSSI, the French agency, is stricter than the British one: it strongly recommends not using generative AI to write the parts that handle authentication, encryption, access rights or sensitive data. In practice, plug into your company's existing sign-in instead of having a new one built.
+
+OWASP, a leading foundation for application security, also advises against vibe coding for complex functions, business-critical programs and programs that will be used for a long time. So a prototype that becomes essential moves to another category: sort again every time the use changes.
+
+## 3. Personal data
+
+A name, an email address, a phone number: that is personal data, even in a small team tool. Four things to do:
+
+1. **Test with fake data.** The CNIL, France's data protection authority, asks for fictitious or anonymised data in development and testing, in a separate environment. So no copy of the real customer file in the prototype.
+2. **Ask for less.** If the year of birth is enough, don't ask for the full date. That example comes from the CNIL, which also suggests avoiding free-text fields: people write things in them that you have no reason to keep.
+3. **Set a time limit.** Personal data can't be kept forever. Decide when it goes, and who checks.
+4. **Tell your data protection officer** before you open the app. They will tell you what to put in the record of processing and how to inform people.
+
+Watch what you give the AI while you build, too. ANSSI and its German counterpart, the BSI, point out that depending on the contract, what you type can leak sensitive information. Use the tool your company has approved, not your personal account.
+
+## 4. Security
+
+OWASP writes that AI-generated code often contains more vulnerabilities than code written by humans. So it has to be reviewed, with tools and with human eyes.
+
+If you can't read code, that's fine, but you need someone who can. Here is what I would ask them:
+
+- **Who can see what?** Sign in as a colleague and try to open someone else's record. Broken access control is number one in the OWASP Top 10 for 2025.
+- **Where are the passwords and keys?** Never in the code. And they get changed when you go to production, which is one of the CNIL's basic precautions.
+- **Where do the building blocks come from?** AI assembles pieces of software made by others. Sometimes it even names some that don't exist. Every one has to be checked.
+- **Who can release?** A person. ANSSI says not to let AI-generated code be committed automatically, without a check.
+
+You can ask another agent to review the first one's work, and the NCSC mentions that option too. Take a brand new one that didn't write the code. It will find things. It doesn't replace the person who says yes. (AI helps. It doesn't sign.)
+
+## 5. Tests
+
+At your computer, you have your own scenario. Other people will never have the same one. So get the app tried by people who didn't build it, without telling them where to click.
+
+Play out at least these:
+
+- the first visit, when everything is empty;
+- a wrong entry, a file that's too big, a double click;
+- a slow connection, or one that drops halfway;
+- a phone;
+- someone using a keyboard only, or a screen reader;
+- someone who isn't supposed to be there;
+- the AI giving a wrong answer or no answer, if your app uses one.
+
+Write the results down. And run the list again after every change: with an agent, a small request can touch something you didn't have in mind.
+
+## 6. Open small, then maintain
+
+Don't open it to everyone on day one. Start with one team, give them an address to report problems, and keep the previous version so you can go back to it.
+
+After that, you need someone. For every app in use, I would write down:
+
+- **who answers** when it breaks, and who covers for them during holidays;
+- **where** the code, the data and the documentation are. Not on the laptop of the person who made it;
+- **when** you update the building blocks and review who has access;
+- **how much** it costs, hosting and tokens included. I explain [how to keep an eye on that bill](/en/posts/what-ai-coding-really-costs/).
+
+The NCSC also warns that code produced this way can become confusing, and so hard to maintain. Ask someone who hasn't followed the project to make one small change. If they can't, the app isn't ready.
+
+## 7. Know how to switch it off
+
+This one is easy to forget, because everyone is thinking about the launch. There are two kinds of stop to plan for.
+
+**The emergency stop.** A leak, a serious error: who cuts it off, how fast, and how do teams work in the meantime? Try it once before you open.
+
+**The end of life.** From the start, set a date to ask whether the app is still useful. If the answer is no:
+
+1. Tell the users, and give them time to get their work out.
+2. Delete the data, or archive what the law requires you to keep.
+3. Remove access and disable the keys.
+4. Shut down the hosting, then check that nothing is still running or costing money.
+
+Apps that pile up are open doors and tokens spent with nobody holding the thread.
+
+## Where to start
+
+Take an internal tool that is neither sensitive nor vital, and put it through the seven steps. You will soon see which ones get stuck in your company. That's where you need people, before you launch the second app. On the team itself, I explain [how we built ours](/en/posts/build-an-ai-team-in-a-large-company/).
+
+This checklist doesn't replace the opinion of your cybersecurity team or your data protection officer. It helps you turn up with answers.
+
+## Sources
+
+On TGV:
+
+- [Alliancy, 17 December 2026: AI opens software creation to non-developers at SNCF (in French)](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a)
+- [La Revue du Digital, 24 November 2026: will AI overturn how SNCF gets the right software? (in French)](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/)
+
+On security and data, checked on 30 December 2026:
+
+- [ANSSI, April 2024: security recommendations for a generative AI system (in French)](https://messervices.cyber.gouv.fr/documents-guides/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf), recommendations 30 to 32
+- [ANSSI and BSI, September 2024: AI Coding Assistants](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/ANSSI_BSI_AI_Coding_Assistants.pdf?__blob=publicationFile&v=7)
+- [NCSC, 18 June 2026: the vibe coding spectrum](https://www.ncsc.gov.uk/blogs/the-vibe-coding-spectrum-approach-to-AI-assisted-software-development)
+- OWASP: [inappropriate trust in AI-generated code](https://owasp.org/Top10/2025/X01_2025-Next_Steps/) and [broken access control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/)
+- CNIL, in French: [managing software development](https://cnil.fr/fr/securite-encadrer-les-developpements-informatiques), [testing your apps](https://cnil.fr/fr/tester-vos-applications), [how long to keep data](https://www.cnil.fr/fr/gerer-la-duree-de-conservation-des-donnees) and [the record of processing](https://www.cnil.fr/fr/definition/registre-des-activites-de-traitement)
+
+---
+
+# Getting AI adopted in a large company
+
+URL: https://cormeraie.fr/en/posts/ai-adoption-in-a-large-company/
+Author: Alexandre Cormeraie · 2026-12-31 · Method, AI adoption, executive committee, large companies
+
+> To get AI adopted in a large company, show a tool that works before you present a strategy. Then leadership has three things to decide: what you rent, what you share and what you keep. Here is how we do it at TGV, France's high-speed trains, and what we didn't manage to do.
+
+## The short answer
+
+1. **Show** a tool that works, to a team that needs it.
+2. **Decide** what you rent, what you share and what you keep.
+3. **Start two teams**: one that builds, one that watches.
+4. **Let people practise**, on something they care about.
+5. **Track use**, not the number of licences.
+
+## Show first
+
+AI is frightening as long as it stays a presentation. At TGV, when a use case comes up, we code a first version and show it to the team. Damien Wattez, our AI and Innovation director, told IT for Business that people come on board little by little, because we show them the concrete value straight away and that takes the mystery out of it.
+
+I saw it again with the Factory, the platform where teams create their internal apps. What makes them happy isn't the technology. It's getting a result in two hours.
+
+Start with a tool nobody ever had, because it cost too much or was never a priority. Some teams didn't even have a simple calendar showing all their communication activities. It's neither sensitive nor vital, and it's useful the next day.
+
+## Three decisions for an executive committee
+
+We summed up our organisation in three principles. I presented them at the FOST trade show in Paris on 1 December 2026, and Alliancy reported them:
+
+| Principle | What it means | The question to ask |
+| --- | --- | --- |
+| **Rent intelligence** | We use the best models on the market, we don't build our own | Could we switch models tomorrow? |
+| **Share capabilities** | Agents and features built by one team serve the others | Who takes over a tool once several teams need it? |
+| **Own your knowledge** | Data and business rules stay with us | Where are our rules written, and who keeps them up to date? |
+
+Models change all the time. Nobody else has your business rules. That's where the effort should go.
+
+One choice is left that AI won't make: saying what we do, what we don't do, and why. At TGV, business teams propose and leadership decides. Many teams turn out to have the same need.
+
+## Two teams, the same budget
+
+If I were starting again, I would put as much budget into analysing the tests as into running them.
+
+One team goes all in on an internal subject. The other watches: what works, what gets stuck, what is worth keeping. It's like a clinical study, with the patients in the middle and the doctors around them.
+
+When you're building, you can't see around you. In our case, my manager is the one who steps back. A big project would need a real team for that. (We didn't do it.)
+
+That second team is what lets you write your own rules and organisation afterwards. Copying ours wouldn't work: it all depends on your habits and your IT.
+
+## Train by doing
+
+In our team, a newcomer understands how to work with our agents in one to two weeks. Understanding doesn't mean producing something very good right away. That takes experience.
+
+What works best is building a small tool for yourself. You learn much better when you care about the subject.
+
+And we often train people in the wrong thing. Anyone can talk to an AI. What matters is being able to describe the result. Take this request:
+
+- **Too vague:** “I want a website to manage payslips.”
+- **Useful:** “I want people who struggle to read their payslip to see in one chart what it is made of, whether something doesn't match their contract, and when their bonus is due.”
+
+The people who succeed are the ones who know their job and the product they want. You already have them.
+
+## What gets in the way
+
+**Banning everything.** People will do it anyway, on their own. At TGV, AI-generated code is kept in one place that the IT department knows about.
+
+**Opening everything.** The most powerful models are expensive and can do real damage. I believe in a kind of licence: everyone gets the tool that matches what they know how to do.
+
+**Forgetting the bill.** It grows with use. I explain how to read it in [What AI coding really costs](/en/posts/what-ai-coding-really-costs/).
+
+**Letting a prototype become a real tool unchecked.** At TGV, a tech lead checks the code before it goes live. The full list is in [Vibe coding to production in a company](/en/posts/vibe-coding-to-production-in-a-company/).
+
+## How to tell it's working
+
+Three signs are worth more than a number of licences: people come back to the tool without being asked, another team wants the same one, and someone from the business changes it on their own.
+
+TGV Studio, our image tool for communication, started with a single team. It was then opened to colleagues at OUIGO and TGV INOUI. In December 2026, Alliancy counted about 400 users.
+
+I'm not giving you a saving in euros: SNCF doesn't disclose that figure.
+
+## Talking about it with your leadership
+
+I speak to executives, in French and English, at CEDEP since November 2023, and at INSEAD. [My dates and topics are here](/en/posts/talks-vibe-coding-enterprise-ai/). To talk about it: [bonjour@cormeraie.fr](mailto:bonjour@cormeraie.fr).
+
+## Sources
+
+- [Alliancy, 17 December 2026 (in French)](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), for the three principles, the two hours and TGV Studio
+- [La Revue du Digital, 24 November 2026 (in French)](https://www.larevuedudigital.com/sncf-lia-va-t-elle-bouleverser-la-maniere-de-disposer-des-bons-logiciels/), for the undisclosed savings
+- [IT for Business, 18 December 2025 (in French)](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+- Connected Mate podcast (in French): [10 October 2026](https://podcast.ausha.co/connectedmate/240-milliards-de-tokens-pour-construire-une-vraie-usine-ia), [24 October 2026](https://podcast.ausha.co/connectedmate/agents-ia-moins-de-taches-plus-de-management) and [4 July 2026](https://podcast.ausha.co/connectedmate/futur-de-l-ia-futur-immediat-soyez-pret-pour-la-rentree)

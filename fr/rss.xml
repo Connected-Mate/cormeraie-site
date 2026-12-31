@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title><![CDATA[Alexandre Cormeraie — Cormeraie]]></title>
+    <link>https://cormeraie.fr/fr/</link>
+    <description><![CDATA[Un seul objectif : créer les meilleures expériences numériques possibles — avec l'IA. Mes apps, mes articles, ce que j'admire.]]></description>
+    <language>fr-fr</language>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://cormeraie.fr/fr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Faire adopter l’IA dans une grande entreprise]]></title>
+      <description><![CDATA[Louer l’intelligence, partager les briques, garder son savoir. Puis montrer au lieu d’expliquer. Voilà ce que je dirais à un comité de direction.]]></description>
+      <link>https://cormeraie.fr/fr/posts/faire-adopter-ia-grande-entreprise/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/faire-adopter-ia-grande-entreprise</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Méthode</category>
+    </item>
+    <item>
+      <title><![CDATA[Vibe coding en entreprise : du prototype à la mise en production]]></title>
+      <description><![CDATA[Votre prototype plaît, et on vous demande de l’ouvrir à tout le monde. Voilà les sept questions à régler avant, et qui doit répondre à chacune.]]></description>
+      <link>https://cormeraie.fr/fr/posts/vibe-coding-entreprise-prototype-production/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/vibe-coding-entreprise-prototype-production</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Méthode</category>
+    </item>
+    <item>
+      <title><![CDATA[Une app iPhone dont l’IA reste sur le téléphone]]></title>
+      <description><![CDATA[Pas de serveur, pas de compte, pas de facture de tokens. Mais une mémoire courte et des iPhone récents. Ce qu’il faut savoir avant de créer une app avec l’IA locale de l’iPhone.]]></description>
+      <link>https://cormeraie.fr/fr/posts/app-iphone-ia-locale/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/app-iphone-ia-locale</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Produit</category>
+    </item>
+    <item>
+      <title><![CDATA[Design engineer : quand la même personne dessine et livre]]></title>
+      <description><![CDATA[Je passe des heures sur le design, et je ne suis pas développeur. Avec des agents de code, je livre quand même. Voilà ce que ça change, et où ça s’arrête.]]></description>
+      <link>https://cormeraie.fr/fr/posts/design-engineer-designer-qui-code-avec-ia/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/design-engineer-designer-qui-code-avec-ia</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Métier</category>
+    </item>
+    <item>
+      <title><![CDATA[Un serveur MCP dans un grand groupe : par où commencer]]></title>
+      <description><![CDATA[Un serveur MCP permet à une IA comme ChatGPT ou Claude d’utiliser vos données et vos services. Voilà comment on a commencé chez TGV, et les questions à se poser avant d’en créer un.]]></description>
+      <link>https://cormeraie.fr/fr/posts/serveur-mcp-grand-groupe/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/serveur-mcp-grand-groupe</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Retour d’expérience</category>
+    </item>
+    <item>
+      <title><![CDATA[Combien coûte le code par IA]]></title>
+      <description><![CDATA[Une même tâche, le même nombre de tokens : 4,40 dollars, 84 cents ou 3 cents. Voilà ce qui fait la facture du code par IA, et comment je la regarde.]]></description>
+      <link>https://cormeraie.fr/fr/posts/combien-coute-le-code-par-ia/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/combien-coute-le-code-par-ia</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Budget</category>
+    </item>
+    <item>
+      <title><![CDATA[Comment on a monté une équipe IA chez TGV, sans développeurs]]></title>
+      <description><![CDATA[Un tech lead, des product owners qui testent tout, un prototype montré aussitôt et presque pas d’agences. Voilà comment on travaille, et ce que je ferais autrement.]]></description>
+      <link>https://cormeraie.fr/fr/posts/monter-une-equipe-ia-grand-groupe/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/monter-une-equipe-ia-grand-groupe</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Méthode</category>
+    </item>
+    <item>
+      <title><![CDATA[Mes conférences sur le vibe coding et l’IA en entreprise]]></title>
+      <description><![CDATA[Où j’ai parlé de vibe coding, d’agents de code et d’adoption de l’IA, à Paris et ailleurs, et ce que je raconte à un comité de direction.]]></description>
+      <link>https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Conférences</category>
+    </item>
+    <item>
+      <title><![CDATA[Chez TGV, ceux qui ne codent pas créent leurs applications]]></title>
+      <description><![CDATA[Une quarantaine d’applications en six mois, imaginées par des équipes métier et codées par des agents IA. Voilà comment on s’organise, qui valide, et ce que ça change.]]></description>
+      <link>https://cormeraie.fr/fr/posts/non-developpeurs-creent-leurs-applications/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/non-developpeurs-creent-leurs-applications</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Retour d’expérience</category>
+    </item>
+    <item>
+      <title><![CDATA[Comment je manage 100 agents IA]]></title>
+      <description><![CDATA[Dans une journée, je travaille avec 20 à plus de 100 agents. Je n’en vois que trois ou quatre. Voilà comment je les organise, et pourquoi c’est devenu un travail de manager.]]></description>
+      <link>https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Méthode</category>
+    </item>
+    <item>
+      <title><![CDATA[Préparez-vous à la nouvelle plateforme]]></title>
+      <description><![CDATA[Android et iOS sont des plateformes, pas deux cibles d’un même code. Avec l’IA, deux nouvelles plateformes arrivent — MCP d’un côté, App Intents de l’autre — et elles ne se travaillent pas de la même façon.]]></description>
+      <link>https://cormeraie.fr/fr/posts/preparez-vous-a-la-nouvelle-plateforme/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/preparez-vous-a-la-nouvelle-plateforme</guid>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Plateformes</category>
+    </item>
+    <item>
+      <title><![CDATA[Le vibe coding n’était qu’un début]]></title>
+      <description><![CDATA[Il n’a jamais été fait pour l’entreprise. Ce qui vient après, ce sont des profils non techniques qui créent du software sans voir une seule ligne de code — et ça demande une organisation que personne n’outille encore.]]></description>
+      <link>https://cormeraie.fr/fr/posts/le-vibe-coding-netait-quun-debut/</link>
+      <guid isPermaLink="true">https://cormeraie.fr/fr/posts/le-vibe-coding-netait-quun-debut</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Métier</category>
+    </item>
+  </channel>
+</rss>
